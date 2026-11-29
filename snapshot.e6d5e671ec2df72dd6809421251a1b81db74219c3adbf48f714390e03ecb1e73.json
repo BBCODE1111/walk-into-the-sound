@@ -62136,6 +62136,763 @@
     "cityStories": {
       "rows": [
         {
+          "id": "bobby-helms-jingle-bell-rock-one-hour-bridge",
+          "city": "納許維爾",
+          "cityEn": "Nashville",
+          "artist": "Bobby Helms",
+          "lens": "製作幕後",
+          "category": "經典歌曲",
+          "anchor": "Helms 嫌這首歌太爛，和吉他手 Hank Garland 花了大約一小時改旋律、加橋段",
+          "work": "Jingle Bell Rock",
+          "year": "1957",
+          "accent": "coral",
+          "title": "Bobby Helms〈Jingle Bell Rock〉：錄音室裡改出來的一小時",
+          "deck": "1957 年秋天，Bobby Helms 在納許維爾錄這首耶誕歌。他嫌原曲太爛，和吉他手 Hank Garland 花了大約一小時改旋律、加橋段。唱片上的詞曲署名，卻從來不是他們兩個。",
+          "publishedAt": "2026-11-29",
+          "reviewedAt": "2026-11-29",
+          "readingMinutes": 3,
+          "people": [
+            "Bobby Helms",
+            "Hank Garland",
+            "Joe Beal",
+            "Jim Boothe",
+            "Paul Cohen",
+            "Anita Kerr Singers"
+          ],
+          "topics": [
+            "製作幕後",
+            "經典歌曲",
+            "耶誕歌"
+          ],
+          "tags": [
+            {
+              "type": "城市",
+              "label": "納許維爾",
+              "aliases": [
+                "Nashville"
+              ]
+            },
+            {
+              "type": "打卡點",
+              "label": "Bradley Film and Recording Studio",
+              "aliases": [
+                "Bradley Film and Recording Studio"
+              ]
+            },
+            {
+              "type": "城市",
+              "label": "布盧明頓",
+              "aliases": [
+                "Bloomington",
+                "Bloomington, Indiana"
+              ]
+            }
+          ],
+          "sections": [
+            {
+              "id": "session",
+              "title": "1957 年秋天，納許維爾的一場錄音",
+              "body": "1957 年 10 月 29 日，Bobby Helms 在納許維爾的 Bradley Film and Recording Studio 錄下〈Jingle Bell Rock〉。製作人是 Paul Cohen，吉他手 Hank Garland，和聲由 Anita Kerr Singers 擔任。[維基百科](https://en.wikipedia.org/wiki/Jingle_Bell_Rock)\n\n那一年，Helms 剛有兩首鄉村榜冠軍〈Fraulein〉和〈My Special Angel〉。Decca 指派他唱這首歌，想搭上 Elvis Presley、Jerry Lee Lewis 帶起的 rockabilly 風潮。[IndyStar](https://web.archive.org/web/20190825023625/https://www.indystar.com/story/news/history/retroindy/2014/12/16/jingle-bell-rock-hoosier-bobby-helms/20477989/)\n\n歌名和部分歌詞延伸自老耶誕歌〈Jingle Bells〉，詞裡順手提到〈Rock Around the Clock〉，還說要去一場「Jingle hop」。短短的前奏之後，Garland 的電吉他主要在樂句空檔裡補上和弦裝飾。[維基百科](https://en.wikipedia.org/wiki/Jingle_Bell_Rock)\n\n發行日期的寫法不一致：維基百科資訊欄寫 1957 年 11 月 28 日由 Decca 發行，內文卻寫這張 Decca 9-30513 是 1957 年 10 月的唱片，頁面上另附一則 1957 年 11 月 25 日的 Billboard 廣告。[維基百科](https://en.wikipedia.org/wiki/Jingle_Bell_Rock)我們只能確定是 1957 年秋冬之間。"
+            },
+            {
+              "id": "credit",
+              "title": "這首歌到底是誰寫的",
+              "body": "唱片上的詞曲署名是 Joe Beal 和 Jim Boothe。[維基百科](https://en.wikipedia.org/wiki/Jingle_Bell_Rock)但 Helms 和 Garland 直到過世都說，歌是他們兩人改出來的。照他們的說法，Beal 和 Boothe 原本交來的歌叫〈Jingle Bell Hop〉，由 Decca 一位主管交給 Helms 錄，和後來大家聽到的版本幾乎不像。[維基百科](https://en.wikipedia.org/wiki/Jingle_Bell_Rock)\n\nHelms 1992 年的說法是：「我真的不想錄，因為那首歌太爛了。所以我和其中一位樂手花了大約一小時，給它配上旋律，再加一段橋段。」[IndyStar](https://web.archive.org/web/20190825023625/https://www.indystar.com/story/news/history/retroindy/2014/12/16/jingle-bell-rock-hoosier-bobby-helms/20477989/)Garland 2001 年講得更直：他讓那首歌「hop」回原來的地方，是他和 Bobby 做出全美國每年耶誕都會聽到的〈Jingle Bell Rock〉。Garland 後來對唱片公司提告，他的弟弟 Billy 至今仍替哥哥主張。[維基百科](https://en.wikipedia.org/wiki/Jingle_Bell_Rock)\n\n署名一直沒有改。兩方說法我們並陳，不替任何一方下結論。"
+            },
+            {
+              "id": "helms",
+              "title": "戴眼罩的歌手",
+              "body": "Helms 1933 年生於印第安納州布盧明頓（Bloomington），父親 Fred Helms 主持地方節目 Monroe County Jamboree；一般認為是 Ernest Tubb 發掘了他，並鼓勵 Decca 簽下他。[IndyStar](https://web.archive.org/web/20190825023625/https://www.indystar.com/story/news/history/retroindy/2014/12/16/jingle-bell-rock-hoosier-bobby-helms/20477989/)\n\n1957 年，他兩度上《The Ed Sullivan Show》，兩次都唱〈My Special Angel〉；12 月 1 日那一集，他和 Buddy Holly、Sam Cooke 同台。[IndyStar](https://web.archive.org/web/20190825023625/https://www.indystar.com/story/news/history/retroindy/2014/12/16/jingle-bell-rock-hoosier-bobby-helms/20477989/)\n\n1970 年代起，他戴上眼罩，說是青少年時角膜潰瘍留下的毛病。他說：「剛開始表演時，燈光亮得要命。我那時就該戴眼罩了。後來那隻眼睛就看不見了。」[IndyStar](https://web.archive.org/web/20190825023625/https://www.indystar.com/story/news/history/retroindy/2014/12/16/jingle-bell-rock-hoosier-bobby-helms/20477989/)\n\n1960 年代以後，熱門歌少了。他晚年住在印第安納鄉間的 Martinsville，1992 年還應邀到印第安納波利斯 Eastwood Middle School 的學生舞會唱〈Jingle Bell Rock〉。他在 1997 年過世。[IndyStar](https://web.archive.org/web/20190825023625/https://www.indystar.com/story/news/history/retroindy/2014/12/16/jingle-bell-rock-hoosier-bobby-helms/20477989/)他後來在 1965、1967、1970、1971、1983 年多次重錄這首歌，維基百科認為最為人知的仍是 1957 年 Paul Cohen 製作的原版。[維基百科](https://en.wikipedia.org/wiki/Jingle_Bell_Rock)\n\n原版也一路被電影借去用：《Lethal Weapon》（1987）、《Home Alone 2: Lost in New York》（1992）和《Jingle All the Way》（1996）都放過它。IndyStar 估計這首歌歷來賣出超過一億張，這個數字只見這篇報導的估算，我們沒有讀到其他佐證。[IndyStar](https://web.archive.org/web/20190825023625/https://www.indystar.com/story/news/history/retroindy/2014/12/16/jingle-bell-rock-hoosier-bobby-helms/20477989/)比較可核對的是下載數：依 Nielsen SoundScan，到 2016 年，原版數位單曲累計 78 萬次下載，在耶誕數位單曲歷來排第九；到 2019 年 12 月，美國累計賣出 89.1 萬份。[維基百科](https://en.wikipedia.org/wiki/Jingle_Bell_Rock)"
+            },
+            {
+              "id": "take",
+              "title": "我們的看法",
+              "body": "我們的看法：如果 Helms 和 Garland 的說法屬實，這首歌最關鍵的一小時發生在錄音室裡，而不是在寫歌人的桌上：旋律、橋段，還有 Garland 在空檔裡補上的吉他。署名卻停在交稿的人身上。\n\n這首歌每年耶誕都回到排行榜，「誰寫的」這個問題也就跟著每年回來一次。唱片上的兩個名字，和錄音室裡那一小時，至今沒有被放在同一張紙上。"
+            },
+            {
+              "id": "chart",
+              "title": "榜單紀錄與選曲理由",
+              "body": "原版在 1957 年發行那一季，登上 Billboard 店頭暢銷榜（Best Sellers in Stores）第 6 名、Most Played C&W by Jockeys 第 13 名，Cashbox 在 1958 年 1 月 11 日那週排第 11 名。[維基百科](https://en.wikipedia.org/wiki/Jingle_Bell_Rock)一年後，它在 1958 年 12 月 22 日那期 Billboard Hot 100 以第 57 名首次進榜。[Billboard Hot 100 1958-12-22](https://www.billboard.com/charts/hot-100/1958-12-22/)到 2026 年 11 月 28 日那期 Hot 100，它排第 9 名，前一週第 28，累計在榜 70 週。[Billboard Hot 100 2026-11-28](https://www.billboard.com/charts/hot-100/2026-11-28/)\n\n選這首，是因為它有原年代的 Billboard 單曲榜紀錄，近七十年後仍在 Hot 100 前十。"
+            }
+          ],
+          "timeline": [
+            {
+              "date": "1957-10-29",
+              "event": "在納許維爾 Bradley Film and Recording Studio 錄音（維基百科）。"
+            },
+            {
+              "date": "1957",
+              "event": "Decca 發行；資訊欄寫 11 月 28 日、內文寫 10 月，兩處不一（維基百科）。"
+            },
+            {
+              "date": "1958-12-22",
+              "event": "Billboard Hot 100 該期第 57 名首次進榜。"
+            },
+            {
+              "date": "1992",
+              "event": "Helms 對 The Indianapolis Star 說他和一位樂手花一小時改歌（IndyStar 2014 引述）。"
+            },
+            {
+              "date": "1997",
+              "event": "Helms 過世（IndyStar）。"
+            }
+          ],
+          "places": [
+            {
+              "name": "Bradley Film and Recording Studio",
+              "detail": "維基百科資訊欄寫，1957 年 10 月 29 日在納許維爾的這間錄音室錄音。現址與現況未查，沒有授權照片，附地圖搜尋連結。",
+              "query": "Bradley Film and Recording Studio, Nashville",
+              "streetView": {
+                "url": "https://www.google.com/maps/search/?api=1&query=Bradley+Film+and+Recording+Studio%2C+Nashville",
+                "label": "Google 地圖"
+              }
+            },
+            {
+              "name": "布盧明頓",
+              "detail": "IndyStar 寫 Helms 是印第安納州布盧明頓人。附城市地圖連結。",
+              "query": "Bloomington, Indiana",
+              "streetView": {
+                "url": "https://www.google.com/maps/search/?api=1&query=Bloomington%2C+Indiana",
+                "label": "Google 地圖"
+              }
+            }
+          ],
+          "listen": {
+            "title": "Jingle Bell Rock",
+            "artist": "Bobby Helms",
+            "note": "先聽前奏後 Hank Garland 在空檔裡補的電吉他，再找橋段在哪裡進來；那是 Helms 說他們一小時裡加上的部分。"
+          },
+          "sources": [
+            {
+              "title": "Wikipedia｜Jingle Bell Rock",
+              "url": "https://en.wikipedia.org/wiki/Jingle_Bell_Rock"
+            },
+            {
+              "title": "IndyStar｜David Lindquist：'Jingle Bell Rock' cemented legacy for Hoosier Bobby Helms（2014-12-16，Internet Archive 2019-08-25 存檔）",
+              "url": "https://web.archive.org/web/20190825023625/https://www.indystar.com/story/news/history/retroindy/2014/12/16/jingle-bell-rock-hoosier-bobby-helms/20477989/"
+            },
+            {
+              "title": "Billboard｜Hot 100（1958-12-22）",
+              "url": "https://www.billboard.com/charts/hot-100/1958-12-22/"
+            },
+            {
+              "title": "Billboard｜Hot 100（2026-11-28）",
+              "url": "https://www.billboard.com/charts/hot-100/2026-11-28/"
+            }
+          ],
+          "interests": [
+            "製作幕後",
+            "經典歌曲"
+          ],
+          "dailyKey": "2026-11-29:bobby-helms-jingle-bell-rock-one-hour-bridge"
+        },
+        {
+          "id": "lewis-capaldi-someone-you-loved-garden-shed-piano",
+          "city": "格拉斯哥",
+          "cityEn": "Glasgow",
+          "artist": "Lewis Capaldi",
+          "lens": "製作幕後",
+          "category": "經典歌曲",
+          "anchor": "一段主歌旋律在手機裡躺了兩個月，Capaldi 坐到後院小屋的鋼琴前，把副歌一遍遍磨出來",
+          "work": "Someone You Loved",
+          "year": "2018",
+          "accent": "sky",
+          "title": "Lewis Capaldi〈Someone You Loved〉：後院小屋裡的鋼琴",
+          "deck": "一段主歌旋律先錄進手機，兩個月後才在後院小屋的鋼琴前接上副歌，進錄音室半小時完成。他先說歌詞刻意寫得開放，一年後才說，是寫給過世的祖母。",
+          "publishedAt": "2026-11-29",
+          "reviewedAt": "2026-11-29",
+          "readingMinutes": 4,
+          "people": [
+            "Lewis Capaldi",
+            "Peter Capaldi",
+            "Jim Lynskey",
+            "Samuel Romans",
+            "Thomas Barnes",
+            "Peter Kelleher",
+            "Benjamin Kohn"
+          ],
+          "topics": [
+            "製作幕後",
+            "經典歌曲"
+          ],
+          "tags": [
+            {
+              "type": "城市",
+              "label": "格拉斯哥",
+              "aliases": [
+                "Glasgow"
+              ]
+            },
+            {
+              "type": "城市",
+              "label": "倫敦",
+              "aliases": [
+                "London"
+              ]
+            },
+            {
+              "type": "打卡點",
+              "label": "The O2 Arena",
+              "aliases": [
+                "The O2 Arena",
+                "O2 Arena"
+              ]
+            }
+          ],
+          "sections": [
+            {
+              "id": "phone",
+              "title": "手機裡那段被忘掉的旋律",
+              "body": "一次錄音工作裡，Lewis Capaldi 和製作團隊正在做另一首歌。那首歌的和弦，讓他腦中冒出一段主歌旋律。他用手機錄下來，然後就把這件事忘了。[NME 2019](https://www.nme.com/news/music/lewis-capaldi-someone-you-loved-lyrics-song-meaning-2465520)\n\n兩個月後，他坐在自家後院小屋裡的鋼琴前，一遍又一遍地磨副歌和導歌。他形容那是「拿頭去撞磚牆」，一坐好幾個小時，只為了換到一段好旋律；他也不同意「好歌會自己掉到你腿上」這種說法。這首歌前後花了大約六個月。[NME 2019](https://www.nme.com/news/music/lewis-capaldi-someone-you-loved-lyrics-song-meaning-2465520)\n\n收尾反而很快。他把旋律帶進製作團隊 TMS 的錄音室，當時大家在做別首歌，他說：「我還有另一個東西。」TMS 讓他用意識流的方式往下唱，大約半小時，歌就完成了。[NME 2019](https://www.nme.com/news/music/lewis-capaldi-someone-you-loved-lyrics-song-meaning-2465520)\n\n詞曲署名是 Capaldi、Samuel Romans，以及身兼製作人的 Thomas Barnes、Peter Kelleher、Benjamin Kohn。[維基百科](https://en.wikipedia.org/wiki/Someone_You_Loved)Official Charts 歌曲頁把最後一位寫成 Benjamin Kohns，兩處拼法不同。[Official Charts 歌曲頁](https://www.officialcharts.com/songs/lewis-capaldi-someone-you-loved/)單曲在 2018 年 11 月 8 日由 Vertigo Records 數位發行，是 EP《Breach》的第三首單曲，後來收進首張專輯《Divinely Uninspired to a Hellish Extent》。[維基百科](https://en.wikipedia.org/wiki/Someone_You_Loved)"
+            },
+            {
+              "id": "grandma",
+              "title": "寫給分手，還是寫給祖母",
+              "body": "2019 年 3 月，歌剛登上英國冠軍，他談到歌詞是刻意寫得開放的。做專輯那段時間，家裡接連有親人過世；他想寫一首既能放進分手、也能放進喪親的歌。他說，一直講自己的事，他已經講膩了。[NME 2019](https://www.nme.com/news/music/lewis-capaldi-someone-you-loved-lyrics-song-meaning-2465520)\n\n他也說過，這段旋律在他手上放了很久。他想寫的不只是失戀，而是更廣的失去：一個原本天天出現在你生活裡的人，突然就不在了。[Big Issue](https://www.bigissue.com/culture/music/the-story-behind-lewis-capaldis-breakthrough-song-someone-you-loved/)\n\n一年後，說法變得具體。2020 年 2 月 18 日，他在倫敦的全英音樂獎（BRIT Awards）拿下年度歌曲，對台下說，很多人以為這首歌寫的是前女友，「其實是寫我祖母，她幾年前過世了」，接著開玩笑說，希望電視台別找她去上戀愛實境節目。[NME 2020](https://www.nme.com/news/music/lewis-capaldi-someone-you-loved-is-not-about-ex-girlfriend-paige-turley-2611218)\n\n同一週，他講了另一條時間線：原本以為專輯已經寫完，心裡有個聲音要他「再試一首」；試了三個月，什麼都沒出來。直到祖母過世後，有一天他坐到鋼琴前隨手彈。他原本還想把這首留到第二張專輯。[NME 2020](https://www.nme.com/news/music/lewis-capaldi-someone-you-loved-is-not-about-ex-girlfriend-paige-turley-2611218)"
+            },
+            {
+              "id": "video",
+              "title": "寄給 Peter Capaldi 的那封信",
+              "body": "第一支 MV 在 2019 年 2 月 28 日上線，和器官捐贈慈善團體 Live Life Give Life 合作。[維基百科](https://en.wikipedia.org/wiki/Someone_You_Loved)片中，演員 Peter Capaldi 飾演喪妻的丈夫：倒敘裡他照顧臨終的妻子，後來去拜訪接受妻子心臟移植的那位女性一家人，再一次聽見妻子的心跳。[Big Issue](https://www.bigissue.com/culture/music/the-story-behind-lewis-capaldis-breakthrough-song-someone-you-loved/)\n\nPeter Capaldi 是 Lewis 父親的遠房表親。找他是臨時起意：在唱片公司討論怎麼讓更多人看到這支影片時，有人提議看看追蹤名單裡有沒有演員，Lewis 隨口說「可以問 Peter Capaldi」。經紀人手上剛好有 Peter 的 email，因為前一年 Peter 來看過他的演出。信寄出去，隔天 Peter 就打電話給經紀人：「我很樂意，把劇本寄給我。」[Big Issue](https://www.bigissue.com/culture/music/the-story-behind-lewis-capaldis-breakthrough-song-someone-you-loved/)\n\n器官捐贈這個題目，和他母親有關。她是神經科護士，常跟他講醫院裡遇到的人和對話。另一個推力是歌迷 Jim Lynskey：他來看過 Capaldi 在格拉斯哥的演出。Lynskey 出生不久感染病毒性腦膜炎，心臟受損，19 歲排上心臟移植名單，創立 Save9Lives；這支 MV 也和 Save9Lives 合作。他在 23 歲過世，沒有等到新的心臟。[Big Issue](https://www.bigissue.com/culture/music/the-story-behind-lewis-capaldis-breakthrough-song-someone-you-loved/)\n\nMV 上線兩天就超過一百萬次觀看，一年後累積約 9,300 萬次。[Big Issue](https://www.bigissue.com/culture/music/the-story-behind-lewis-capaldis-breakthrough-song-someone-you-loved/)"
+            },
+            {
+              "id": "take",
+              "title": "我們的看法",
+              "body": "我們的看法：這首歌被很多人當成分手歌聽了好幾年，寫歌的人後來才說是寫給祖母。2019 年他刻意把詞寫開，讓兩種失去都能放進去；MV 又把它接到器官捐贈，畫面上出現第三種失去。三層意思疊在同一段鋼琴上，聽的人各自帶走自己的那一層，這和他當初想「寫寬一點」的打算是一致的。\n\n寫作過程的兩種說法也值得並排看。2019 年的版本是：手機錄音、兩個月後在小屋鋼琴前磨、進錄音室半小時完成；2020 年的版本是：三個月寫不出來，祖母過世後坐到鋼琴前。兩次講的重點不同，我們不替他合併成一個版本。可以確定的是，「半小時」指的是錄音室裡那一段，不是整首歌的時間。"
+            },
+            {
+              "id": "chart",
+              "title": "榜單紀錄與選曲理由",
+              "body": "這首歌在 2018 年 11 月 16 日那期英國官方單曲榜以第 100 名首次進榜。[Official Singles Chart 2018-11-16](https://www.officialcharts.com/charts/singles-chart/20181116/7501/)之後慢慢往上爬，2019 年 2 月 1 日第一次進前十，一個月後登上冠軍，連續七週；Official Charts 把它列為 2019 年英國最大的一首歌。[Official Charts 歌曲頁](https://www.officialcharts.com/songs/lewis-capaldi-someone-you-loved/)\n\n選這首，是因為它有完整的原年代英國單曲榜紀錄：從第 100 名一路爬到冠軍，正是這首歌最常被提起的地方。"
+            }
+          ],
+          "timeline": [
+            {
+              "date": "2018-11-08",
+              "event": "Vertigo Records 數位發行單曲（維基百科）。"
+            },
+            {
+              "date": "2018-11-16",
+              "event": "英國官方單曲榜 2018-11-16 榜期第 100 名首次進榜（歌曲頁該期標 22/11/2018）。"
+            },
+            {
+              "date": "2019-02-28",
+              "event": "Peter Capaldi 主演的第一支 MV 上線（維基百科）。"
+            },
+            {
+              "date": "2019-03-22",
+              "event": "NME 刊出 Capaldi 談寫作過程與開放式歌詞的訪談。"
+            },
+            {
+              "date": "2020-02-18",
+              "event": "全英音樂獎年度歌曲；Capaldi 在台上說歌是寫給祖母（NME）。"
+            }
+          ],
+          "places": [
+            {
+              "name": "格拉斯哥",
+              "detail": "Big Issue 寫，Jim Lynskey 來看過 Capaldi 在格拉斯哥的演出，是 MV 與器官捐贈題目的推力之一。具體場館不明，附城市地圖連結。",
+              "query": "Glasgow",
+              "streetView": {
+                "url": "https://www.google.com/maps/search/?api=1&query=Glasgow",
+                "label": "Google 地圖"
+              }
+            },
+            {
+              "name": "The O2 Arena",
+              "detail": "NME 圖說：2020 年 2 月 18 日全英音樂獎在倫敦 The O2 Arena 舉行，Capaldi 當晚說這首歌寫的是祖母。沒有授權照片，附地圖連結。",
+              "query": "The O2 Arena, London",
+              "streetView": {
+                "url": "https://www.google.com/maps/search/?api=1&query=The+O2+Arena%2C+London",
+                "label": "Google 地圖"
+              }
+            }
+          ],
+          "listen": {
+            "title": "Someone You Loved",
+            "artist": "Lewis Capaldi",
+            "note": "先聽主歌那段旋律，再聽副歌進來時鋼琴怎麼撐住整首歌；聽完再對照 MV，看同一段旋律放在不同的失去上。"
+          },
+          "sources": [
+            {
+              "title": "NME｜Sam Moore：Lewis Capaldi explains meaning and inspiration behind Number One single 'Someone You Loved'（2019-03-22）",
+              "url": "https://www.nme.com/news/music/lewis-capaldi-someone-you-loved-lyrics-song-meaning-2465520"
+            },
+            {
+              "title": "NME｜Patrick Clarke：Lewis Capaldi says that 'Someone You Loved' is not about ex-girlfriend Paige Turley（2020-02-18）",
+              "url": "https://www.nme.com/news/music/lewis-capaldi-someone-you-loved-is-not-about-ex-girlfriend-paige-turley-2611218"
+            },
+            {
+              "title": "Big Issue｜Steven MacKenzie：The story behind Lewis Capaldi's breakthrough song Someone You Loved（2020-03-10）",
+              "url": "https://www.bigissue.com/culture/music/the-story-behind-lewis-capaldis-breakthrough-song-someone-you-loved/"
+            },
+            {
+              "title": "Wikipedia｜Someone You Loved",
+              "url": "https://en.wikipedia.org/wiki/Someone_You_Loved"
+            },
+            {
+              "title": "Official Charts｜SOMEONE YOU LOVED – LEWIS CAPALDI（歌曲頁與榜史）",
+              "url": "https://www.officialcharts.com/songs/lewis-capaldi-someone-you-loved/"
+            },
+            {
+              "title": "Official Charts｜Official Singles Chart on 16/11/2018",
+              "url": "https://www.officialcharts.com/charts/singles-chart/20181116/7501/"
+            }
+          ],
+          "interests": [
+            "製作幕後",
+            "經典歌曲"
+          ],
+          "dailyKey": "2026-11-29:lewis-capaldi-someone-you-loved-garden-shed-piano"
+        },
+        {
+          "id": "lisa-leave-with-me-always-lalisa-end-credits",
+          "city": "拉斯維加斯",
+          "cityEn": "Las Vegas",
+          "artist": "LISA",
+          "lens": "製作幕後",
+          "category": "新歌觀察",
+          "anchor": "拉斯維加斯駐唱開幕場第四幕的最後，LISA 唱了一首還沒發行的歌",
+          "work": "Leave With Me",
+          "year": "2026",
+          "accent": "sage",
+          "title": "LISA〈Leave With Me〉：紀錄片片尾的那首道別",
+          "deck": "拉斯維加斯駐唱開幕場的第四幕最後，LISA 唱了一首還沒發行的歌。它原本放在紀錄片《Always Lalisa》的片尾：木吉他、慢拍的鼓，謝謝前任放她走，然後帶著自己離開。",
+          "publishedAt": "2026-11-29",
+          "reviewedAt": "2026-11-29",
+          "readingMinutes": 3,
+          "people": [
+            "LISA",
+            "Sue Kim",
+            "Feli Ferraro",
+            "Tyler Spry",
+            "Ali Tamposi",
+            "Shintaro Yasuda"
+          ],
+          "topics": [
+            "製作幕後",
+            "新歌觀察",
+            "電影與影集"
+          ],
+          "tags": [
+            {
+              "type": "城市",
+              "label": "拉斯維加斯",
+              "aliases": [
+                "Las Vegas"
+              ]
+            },
+            {
+              "type": "打卡點",
+              "label": "The Colosseum at Caesars Palace",
+              "aliases": [
+                "The Colosseum at Caesars Palace",
+                "凱撒宮 The Colosseum"
+              ]
+            },
+            {
+              "type": "城市",
+              "label": "多倫多",
+              "aliases": [
+                "Toronto"
+              ]
+            }
+          ],
+          "sections": [
+            {
+              "id": "vegas",
+              "title": "第四幕最後一首",
+              "body": "拉斯維加斯凱撒宮的 The Colosseum，LISA 的駐唱演出《VIVA LA LISA》開幕。前面唱了〈Rockstar〉〈Money〉〈Moonlit Floor〉〈Born Again〉，到第四幕的最後，她唱了一首還沒發行的新歌〈Leave With Me〉，這是它在全世界的第一次公開演唱。同一場也是〈Cut U Off〉和〈Cobra〉的現場首演。[Billboard 11/18](https://www.billboard.com/music/pop/lisa-new-single-leave-with-me-always-lalisa-movie-watch-video-1236384860/)\n\n她是第一位在拉斯維加斯開駐唱演出的 K-pop 藝人。[Billboard 11/18](https://www.billboard.com/music/pop/lisa-new-single-leave-with-me-always-lalisa-movie-watch-video-1236384860/)那一晚她也第一次唱完新 EP《PRESS PLAY》全部的歌，壓軸是〈SaWaDiKa〉；那張 EP 在 10 月下旬才發行。[Sony Music Japan](https://www.sonymusic.co.jp/artist/LISA/info/588744)駐唱沒有在開幕週結束，11 月 27、28、29 日，她回到同一個舞台，再唱三場。[Billboard 11/18](https://www.billboard.com/music/pop/lisa-new-single-leave-with-me-always-lalisa-movie-watch-video-1236384860/)\n\n開幕的日期有兩種寫法。Complex 寫駐唱 11 月 12 日開幕、共六場；[Complex](https://www.complex.com/music/a/alex-ocho/lisa-always-lalisa-youtube-premium-documentary-how-to-watch)Billboard 11 月 18 日的報導和 Sony Music 11 月 19 日的稿子，都只寫「上週末」。[Billboard 11/18](https://www.billboard.com/music/pop/lisa-new-single-leave-with-me-always-lalisa-movie-watch-video-1236384860/)[Sony Music Japan](https://www.sonymusic.co.jp/artist/LISA/info/588744)"
+            },
+            {
+              "id": "credits",
+              "title": "寫給紀錄片的片尾",
+              "body": "〈Leave With Me〉是為紀錄片《Always Lalisa》做的歌，放在片尾字幕。[Billboard 11/18](https://www.billboard.com/music/pop/lisa-new-single-leave-with-me-always-lalisa-movie-watch-video-1236384860/)[YouTube 官方部落格](https://blog.youtube/culture-and-trends/youtube-premium-always-lalisa-documentary/)戲院放映時，歌迷已經在片尾聽過它，直到 11 月 18 日才正式發行。[Billboard 11/10](https://www.billboard.com/culture/tv-film/blackpink-lisa-new-song-always-lalisa-doc-streaming-date-1236378888/)日本的發行日標 11 月 18 日，配信則在日本時間 11 月 19 日上線，MV 一起推出。[Sony Music Japan](https://www.sonymusic.co.jp/artist/LISA/info/588744)\n\n詞曲由 LISA 與 Feli Ferraro、Tyler Spry、Ali Tamposi、Shintaro Yasuda 共同創作。歌一開始是輕撥的木吉他，她用氣音唱：昨天，吻別它，擦乾眼睛，抬起頭，「I leave with me」；看看時間，輪到我了，張開翅膀飛。[Billboard 11/18](https://www.billboard.com/music/pop/lisa-new-single-leave-with-me-always-lalisa-movie-watch-video-1236384860/)\n\n鼓拍放得很慢，編曲很空。她在歌裡謝謝前任放她走，讓她走到真正屬於自己的地方：沒有怨懟，對錯都把她放到了該在的位置；你要來或留下都可以，「無論如何，我會帶著自己離開」。Billboard 形容它有 Kacey Musgraves 式慵懶民謠抒情的味道。[Billboard 11/18](https://www.billboard.com/music/pop/lisa-new-single-leave-with-me-always-lalisa-movie-watch-video-1236384860/)MV 用的是紀錄片裡的畫面。[Billboard 11/18](https://www.billboard.com/music/pop/lisa-new-single-leave-with-me-always-lalisa-movie-watch-video-1236384860/)"
+            },
+            {
+              "id": "film",
+              "title": "一年的獨立",
+              "body": "《Always Lalisa》由 Sue Kim 執導、Sony Music Vision 製作，跟拍 LISA 第一次離開 BLACKPINK、獨自工作的一年：發行專輯《Alter Ego》，第一次以個人身分登上 Coachella，在《The White Lotus》第一次演戲，還有成立自己的公司 LLOUD。這一年有倒數，時間到了她就要回團。[YouTube 官方部落格](https://blog.youtube/culture-and-trends/youtube-premium-always-lalisa-documentary/)片方的簡介寫，在西方市場自己開路，帶來新的壓力和無止盡的檢視，她得用自己的條件重新定義自己。[Billboard 11/10](https://www.billboard.com/culture/tv-film/blackpink-lisa-new-song-always-lalisa-doc-streaming-date-1236378888/)\n\n片子 2026 年 9 月在多倫多國際影展首映，10 月在戲院和 IMAX 上映，[Billboard 11/10](https://www.billboard.com/culture/tv-film/blackpink-lisa-new-song-always-lalisa-doc-streaming-date-1236378888/)Complex 寫的戲院上映日是 10 月 12 日。[Complex](https://www.complex.com/music/a/alex-ocho/lisa-always-lalisa-youtube-premium-documentary-how-to-watch)11 月 18 日起，它在 YouTube Premium 獨家上線，這則消息由 YouTube 全球音樂主管 Lyor Cohen 在官方部落格具名公布。[YouTube 官方部落格](https://blog.youtube/culture-and-trends/youtube-premium-always-lalisa-documentary/)LISA 在 YouTube 公布的聲明裡說，YouTube 從一開始就支持她的音樂和她與全球歌迷的連結；把這部片放在 YouTube Premium，等於給她一個全球的舞台，用很私人的方式說自己的故事。[YouTube 官方部落格](https://blog.youtube/culture-and-trends/youtube-premium-always-lalisa-documentary/)"
+            },
+            {
+              "id": "take",
+              "title": "我們的看法",
+              "body": "我們的看法：這首歌放在片尾，像是替那一年做結算。歌詞不寫離開了誰，寫的是「帶著自己走」；編曲只有木吉他和慢拍的鼓，和她在拉斯維加斯舞台上那些高能量的曲目放在同一場，反差很大。紀錄片拍的是她獨立的一年，片尾曲沒有把它唱成勝利宣言，而是唱成一句平靜的道別：謝謝過去，也不怪誰。\n\n駐唱的開幕場先唱、紀錄片片尾先放、最後才正式發行，這首歌是先在現場和戲院裡被聽見，才進到串流平台。"
+            },
+            {
+              "id": "chart",
+              "title": "榜單紀錄與選曲理由",
+              "body": "2026 年 11 月 26 日那期 KKBOX 西洋單曲週榜，〈Leave With Me〉新進第 17 名。[KKBOX 西洋單曲週榜 2026-11-26](https://kma.kkbox.com/charts/weekly/song?terr=tw&lang=tc&cate=390&date=2026-11-26)Spotify 泰國每日榜 2026 年 11 月 27 日，它排第 125 名，是在榜第 9 天，最高曾到第 70。[kworb：Spotify 泰國每日榜](https://kworb.net/spotify/country/th_daily.html)\n\n選這首，是因為它發行十天內就新進台灣西洋週榜前二十，而且創作來源和用途都查得到：一首為紀錄片片尾寫的歌。"
+            }
+          ],
+          "timeline": [
+            {
+              "date": "2026-09",
+              "event": "《Always Lalisa》在多倫多國際影展首映（Billboard 11/10）。"
+            },
+            {
+              "date": "2026-10",
+              "event": "戲院與 IMAX 上映；Complex 寫 10 月 12 日（Billboard 11/10、Complex）。"
+            },
+            {
+              "date": "2026-11",
+              "event": "拉斯維加斯駐唱開幕場首唱〈Leave With Me〉；開幕日 Complex 寫 11/12，Billboard、Sony 寫「上週末」。"
+            },
+            {
+              "date": "2026-11-18",
+              "event": "單曲發行、紀錄片上線 YouTube Premium（YouTube Blog、Billboard）；日本配信為日本時間 11/19（Sony Music Japan）。"
+            },
+            {
+              "date": "2026-11-26",
+              "event": "KKBOX 西洋單曲週榜新進第 17 名。"
+            }
+          ],
+          "places": [
+            {
+              "name": "The Colosseum at Caesars Palace",
+              "detail": "Billboard 與 Sony Music Japan 寫，LISA 在此開駐唱演出《VIVA LA LISA》，開幕場首唱〈Leave With Me〉。沒有授權照片，附地圖連結。",
+              "query": "The Colosseum at Caesars Palace, Las Vegas",
+              "streetView": {
+                "url": "https://www.google.com/maps/search/?api=1&query=The+Colosseum+at+Caesars+Palace%2C+Las+Vegas",
+                "label": "Google 地圖"
+              }
+            },
+            {
+              "name": "多倫多",
+              "detail": "Billboard 寫，《Always Lalisa》2026 年 9 月在多倫多國際影展首映。放映場館不明，附城市地圖連結。",
+              "query": "Toronto",
+              "streetView": {
+                "url": "https://www.google.com/maps/search/?api=1&query=Toronto",
+                "label": "Google 地圖"
+              }
+            }
+          ],
+          "listen": {
+            "title": "Leave With Me",
+            "artist": "LISA",
+            "note": "先聽開頭的木吉他和氣音，再聽鼓拍有多慢；最後一句「I leave with me」是她給那一年的結語。"
+          },
+          "sources": [
+            {
+              "title": "Billboard｜Gil Kaufman：LISA Drops Emotional New Single 'Leave With Me' From 'Always Lalisa' Movie: Listen（2026-11-18）",
+              "url": "https://www.billboard.com/music/pop/lisa-new-single-leave-with-me-always-lalisa-movie-watch-video-1236384860/"
+            },
+            {
+              "title": "Billboard｜Hannah Dailey：LISA of BLACKPINK to Release New Song 'Leave With Me' as 'Always Lalisa' Doc Heads to Streaming（2026-11-10）",
+              "url": "https://www.billboard.com/culture/tv-film/blackpink-lisa-new-song-always-lalisa-doc-streaming-date-1236378888/"
+            },
+            {
+              "title": "YouTube Blog｜Lyor Cohen：Watch the 'Always Lalisa' documentary with YouTube Premium on November 18（2026-11-10）",
+              "url": "https://blog.youtube/culture-and-trends/youtube-premium-always-lalisa-documentary/"
+            },
+            {
+              "title": "ソニーミュージック｜LISA：初のドキュメンタリー映画『Always Lalisa』のエンドクレジットを飾る新曲「Leave With Me」をMVと共にサプライズリリース！（2026-11-19）",
+              "url": "https://www.sonymusic.co.jp/artist/LISA/info/588744"
+            },
+            {
+              "title": "Complex｜Alex Ocho：LISA's 'Always Lalisa' Documentary Is Coming to YouTube: What to Know（2026-11-12）",
+              "url": "https://www.complex.com/music/a/alex-ocho/lisa-always-lalisa-youtube-premium-documentary-how-to-watch"
+            },
+            {
+              "title": "KKBOX 風雲榜｜西洋單曲週榜（標示日期 2026-11-26）",
+              "url": "https://kma.kkbox.com/charts/weekly/song?terr=tw&lang=tc&cate=390&date=2026-11-26"
+            },
+            {
+              "title": "kworb｜Spotify Daily Chart - Thailand（2026/11/27）",
+              "url": "https://kworb.net/spotify/country/th_daily.html"
+            }
+          ],
+          "interests": [
+            "製作幕後",
+            "新歌觀察",
+            "電影與影集",
+            "現場演出"
+          ],
+          "dailyKey": "2026-11-29:lisa-leave-with-me-always-lalisa-end-credits"
+        },
+        {
+          "id": "power-station-wo-hen-hao-pian-mv-vote-ending",
+          "city": "",
+          "cityEn": "",
+          "artist": "動力火車",
+          "lens": "MV 與地點",
+          "category": "經典歌曲",
+          "anchor": "MV 拍成上下兩集，男主角該不該被騙交給觀眾投票，動力火車兩人自己也希望他被騙",
+          "work": "我很好騙",
+          "year": "2021",
+          "accent": "amber",
+          "title": "動力火車〈我很好騙〉：結局交給觀眾，大家選了被騙",
+          "deck": "MV 拍成上下兩集，男主角到底有沒有被騙，交給觀眾投票。票數破萬，連動力火車兩人都希望他被騙。封面上遮住他們眼睛的那雙手，是同門師妹周蕙的。",
+          "publishedAt": "2026-11-29",
+          "reviewedAt": "2026-11-29",
+          "readingMinutes": 3,
+          "people": [
+            "動力火車",
+            "尤秋興",
+            "顏志琳",
+            "施人誠",
+            "阿沁",
+            "盧家宏",
+            "納豆",
+            "邱偲琹",
+            "殷振豪",
+            "周蕙",
+            "蘇益良"
+          ],
+          "topics": [
+            "MV 與地點",
+            "經典歌曲"
+          ],
+          "tags": [],
+          "sections": [
+            {
+              "id": "vote",
+              "title": "男主角該不該被騙，交給觀眾投",
+              "body": "2021 年 4 月，動力火車的新歌 MV 拍成上下兩集，4 月 6 日、7 日接連上架，像追劇一樣播。[華研國際 4/6](https://www.him.com.tw/newscon.php?nid=821)納豆飾演的男主角，一次又一次拿錢給邱偲琹飾演的女友：她說貓生病要動手術，又說自己和人擦撞、對方要她賠錢。她到底是真心，還是詐騙？[TVBS](https://news.tvbs.com.tw/entertainment/1493112)唱片公司把結局交給觀眾，4 月 7 日到 12 日開放投票。[華研國際 4/6](https://www.him.com.tw/newscon.php?nid=821)\n\n票數衝破一萬。尤秋興和顏志琳還親自接聽粉絲的投票電話，有一位人在荷蘭的歌迷，不管時差打越洋電話來投。兩人心裡都希望男主角是被騙的：尤秋興先開玩笑說，看納豆在 MV 裡被欺負很開心，接著說，故事不一定要那麼幸福，現實的人生和愛情本來就很難。[華研國際 4/14](https://www.him.com.tw/newscon.php?nid=822)\n\n4 月 13 日，他們找來納豆一起直播開票，同步首播完整版。[華研國際 4/14](https://www.him.com.tw/newscon.php?nid=822)結果是，觀眾最想看納豆繼續被騙。為了這個結局，前後一共拍了 3 支影片，合計點閱超過 50 萬，還上了 YouTube 發燒榜。[TVBS](https://news.tvbs.com.tw/entertainment/1493112)\n\n動力火車自己也在 MV 裡客串，穿連身工作服演四驅車店的店員。兩人說小時候家裡只有三輪車，沒玩過四驅車，到了現場直接玩起來，顏志琳眼睛發亮：「真的衝好快！」導演殷振豪，這是他們繼〈跳上車子離開傷心的台北〉之後再次合作。[華研國際 4/14](https://www.him.com.tw/newscon.php?nid=822)"
+            },
+            {
+              "id": "lyric",
+              "title": "施人誠寫給「變成大人」的動力火車",
+              "body": "〈我很好騙〉由 F.I.R. 阿沁和盧家宏作曲、施人誠作詞。[華研國際 4/6](https://www.him.com.tw/newscon.php?nid=821)施人誠的切入點是一個問句：總是鎮守愛情、獨自承擔失戀心痛的動力火車，如果變成大人以後，坦率面對自己的軟弱，會是什麼樣子？[LINE MUSIC](https://music-tw.line.me/album/4095706)\n\n歌詞用第一人稱，寫一個為愛盲目、寂寞到甘心受騙的人，卑微到只求對方下手輕一點。[LINE MUSIC](https://music-tw.line.me/album/4095706)兩人說自己沒有歌裡那種感情經驗，但配唱時很投入，直呼太慘、太苦。被問到有沒有覺得自己很好騙，顏志琳說，女兒們很喜歡騙他考試考不好，看到成績單才發現其實考了高分。[華研國際 4/6](https://www.him.com.tw/newscon.php?nid=821)\n\n這是他們睽違五年的專輯《都是因為愛》的首波主打：單曲 4 月 9 日先上架，專輯 4 月 23 日發行。在這之前，2020 年 11 月他們先推出數位雙單曲〈永遠不回頭〉和〈跳上車子離開傷心的台北〉。[華研國際 4/6](https://www.him.com.tw/newscon.php?nid=821)"
+            },
+            {
+              "id": "hands",
+              "title": "遮住眼睛的那雙手",
+              "body": "單曲的視覺由攝影師蘇益良掌鏡：一雙女性的手遮住動力火車的眼睛和臉，背景顏色濃烈，排版上下顛倒，對應歌裡的為愛盲目、神魂顛倒。[LINE MUSIC](https://music-tw.line.me/album/4095706)\n\n手的主人是同門師妹周蕙。公司說需要一位手模，動力火車主動提議找她。周蕙說，手其實不是她最有自信的部位，但修長的手指還是讓她有點驕傲；拍攝前一天，她特地去做了手部保養。尤秋興的評語是：「周蕙的手真的很嫩，只是有一點冰冰的。」三人看到成品，自嘲是另類的「黑白配」。[華研國際 4/6](https://www.him.com.tw/newscon.php?nid=821)"
+            },
+            {
+              "id": "take",
+              "title": "我們的看法",
+              "body": "我們的看法：一首叫〈我很好騙〉的歌，MV 的結局真的交給觀眾，而多數人選擇讓男主角繼續被騙，動力火車兩人也站在同一邊。這讓歌裡「只求對方下手輕一點」不只是自憐，更像一個想清楚的選擇：明知道可能被騙，還是把心交出去。\n\n施人誠把大人的軟弱寫成第一人稱，交給兩把高亢的嗓子來唱，反差就在這裡。[華研國際 4/6](https://www.him.com.tw/newscon.php?nid=821)封面讓別人的手遮住他們的眼睛，MV 讓觀眾替男主角做決定，整套包裝都在講同一件事：被愛蒙住眼睛的人，自己看不見。"
+            },
+            {
+              "id": "chart",
+              "title": "榜單紀錄與選曲理由",
+              "body": "這首歌在 Hit FM 聯播網 2021 年度百首單曲排行榜排第 9 名。[Hit FM 2021 年度百首](https://www.hitoradio.com/newweb/chart_2.php?ch_year=2021)到 2026 年 11 月 26 日那期 KKBOX 華語單曲週榜，它仍在第 49 名，前一週是第 53 名。[KKBOX 華語單曲週榜 2026-11-26](https://kma.kkbox.com/charts/weekly/song?terr=tw&lang=tc&cate=297&date=2026-11-26)\n\n選這首，是因為它有原年代年度單曲榜前十的紀錄，五年後仍留在串流週榜上。"
+            }
+          ],
+          "timeline": [
+            {
+              "date": "2021-04-06",
+              "event": "MV 上集上架；下集 4 月 7 日（華研國際）。"
+            },
+            {
+              "date": "2021-04-07",
+              "event": "結局投票開始，至 4 月 12 日（華研國際）。"
+            },
+            {
+              "date": "2021-04-09",
+              "event": "單曲數位上架（華研國際、LINE MUSIC）。"
+            },
+            {
+              "date": "2021-04-13",
+              "event": "與納豆直播開票，首播完整版；觀眾選「被騙」（華研國際、TVBS）。"
+            },
+            {
+              "date": "2021-04-23",
+              "event": "專輯《都是因為愛》發行（華研國際）。"
+            }
+          ],
+          "places": [],
+          "listen": {
+            "title": "我很好騙",
+            "artist": "動力火車",
+            "note": "先聽副歌第一句「我很好騙」，再對照 MV 結局：觀眾選了讓男主角繼續被騙。"
+          },
+          "sources": [
+            {
+              "title": "華研國際音樂｜動力火車五年磨一輯 首波主打《我很好騙》MV結局粉絲說了算（2021-04-06）",
+              "url": "https://www.him.com.tw/newscon.php?nid=821"
+            },
+            {
+              "title": "華研國際音樂｜動力火車新專輯未出先轟動 千人搶看《我很好騙》大結局（2021-04-14）",
+              "url": "https://www.him.com.tw/newscon.php?nid=822"
+            },
+            {
+              "title": "LINE MUSIC｜我很好騙（單曲頁與介紹，2021-04-09）",
+              "url": "https://music-tw.line.me/album/4095706"
+            },
+            {
+              "title": "TVBS 新聞｜楊慈茵：動力火車《我很好騙》MV大結局！納豆苦練邱偲琹仍GG（2021-04-14）",
+              "url": "https://news.tvbs.com.tw/entertainment/1493112"
+            },
+            {
+              "title": "Hit FM 聯播網｜2021 年度百首單曲排行榜",
+              "url": "https://www.hitoradio.com/newweb/chart_2.php?ch_year=2021"
+            },
+            {
+              "title": "KKBOX 風雲榜｜華語單曲週榜（標示日期 2026-11-26）",
+              "url": "https://kma.kkbox.com/charts/weekly/song?terr=tw&lang=tc&cate=297&date=2026-11-26"
+            }
+          ],
+          "interests": [
+            "MV 與地點",
+            "經典歌曲"
+          ],
+          "dailyKey": "2026-11-29:power-station-wo-hen-hao-pian-mv-vote-ending"
+        },
+        {
+          "id": "slade-merry-xmas-everybody-record-plant-stairwell",
+          "city": "紐約",
+          "cityEn": "New York",
+          "artist": "Slade",
+          "lens": "製作幕後",
+          "category": "經典歌曲",
+          "anchor": "Noddy Holder 喝完酒回爸媽家，在童年臥室配著威士忌一晚寫完詞；副歌是他六年前丟掉的〈搖椅〉",
+          "work": "Merry Xmas Everybody",
+          "year": "1973",
+          "accent": "coral",
+          "title": "Slade〈Merry Xmas Everybody〉：在紐約的樓梯間喊耶誕快樂",
+          "deck": "Noddy Holder 在童年臥室配著威士忌，一晚寫完詞；副歌來自他六年前丟掉的一首〈搖椅〉。幾個月後，四個英國人在紐約的熱浪裡，把耶誕大合唱錄在辦公大樓的走廊上。",
+          "publishedAt": "2026-11-29",
+          "reviewedAt": "2026-11-29",
+          "readingMinutes": 3,
+          "people": [
+            "Slade",
+            "Noddy Holder",
+            "Jim Lea",
+            "Don Powell",
+            "Dave Hill",
+            "Chas Chandler",
+            "John Lennon"
+          ],
+          "topics": [
+            "製作幕後",
+            "經典歌曲",
+            "耶誕歌"
+          ],
+          "tags": [
+            {
+              "type": "城市",
+              "label": "紐約",
+              "aliases": [
+                "New York",
+                "New York City"
+              ]
+            },
+            {
+              "type": "打卡點",
+              "label": "Record Plant",
+              "aliases": [
+                "Record Plant",
+                "Record Plant New York"
+              ]
+            },
+            {
+              "type": "城市",
+              "label": "沃爾索爾",
+              "aliases": [
+                "Walsall"
+              ]
+            }
+          ],
+          "sections": [
+            {
+              "id": "bedroom",
+              "title": "威士忌和童年的臥室",
+              "body": "1973 年的某個晚上，Noddy Holder 在家鄉沃爾索爾（Walsall）的酒吧喝了幾杯，回爸媽家過夜。他拿出一瓶威士忌，走進童年的臥室，兩三個小時後，耶誕歌的詞寫完了，連中段都在那一晚完成。他只是把跟耶誕有關的一切想過一遍：一家人的耶誕，小時候的記憶。[Official Charts 2023 專訪](https://www.officialcharts.com/chart-news/christmas-number-1-contenders-slade-merry-xmas-everybody-noddy-holder-interview-2023/)\n\n那間酒吧在哪，說法不一。Holder 2023 年說是沃爾索爾「我的在地酒吧」；[Official Charts 2023 專訪](https://www.officialcharts.com/chart-news/christmas-number-1-contenders-slade-merry-xmas-everybody-noddy-holder-interview-2023/)MusicRadar 寫是樂團常去的 The Trumpet，在伍爾弗漢普頓（Wolverhampton）的 Bilston 一帶；[MusicRadar](https://www.musicradar.com/artists/its-christmaaaas-how-slade-created-a-festive-classic-with-a-little-help-from-john-lennon)維基百科寫的是伍爾弗漢普頓一間酒吧，詞則是在他母親位於沃爾索爾的家裡寫的。[維基百科](https://en.wikipedia.org/wiki/Merry_Xmas_Everybody)\n\n他想寫英國工人家庭的耶誕。那一年礦工罷工，很多行業也跟著停擺，他覺得大家需要一點東西打起精神，他自己也是，於是寫下「Look to the future now, it's only just begun」。寫到「奶奶是不是總說老歌最好」那一句，他知道這首歌成了。[MusicRadar](https://www.musicradar.com/artists/its-christmaaaas-how-slade-created-a-festive-classic-with-a-little-help-from-john-lennon)"
+            },
+            {
+              "id": "rockingchair",
+              "title": "一首被丟掉的〈搖椅〉",
+              "body": "起點其實是 Jim Lea。大約在寫歌的前一年，他被岳母激將，要他寫一首耶誕歌。他在淋浴時想到主歌旋律，卻卡在副歌。[Official Charts 2023 專訪](https://www.officialcharts.com/chart-news/christmas-number-1-contenders-slade-merry-xmas-everybody-noddy-holder-interview-2023/)Lea 1984 年回想，那次淋浴時他人在美國某處。[MusicRadar](https://www.musicradar.com/artists/its-christmaaaas-how-slade-created-a-festive-classic-with-a-little-help-from-john-lennon)\n\n副歌是回收來的。1967 年，Holder 寫過一首〈Buy Me A Rocking Chair〉，後來丟進了垃圾桶。[Official Charts 2023 專訪](https://www.officialcharts.com/chart-news/christmas-number-1-contenders-slade-merry-xmas-everybody-noddy-holder-interview-2023/)Lea 一直記得那段副歌：「買張搖椅給我，看世界走過。」他覺得很有《Sgt. Pepper》的味道，把新寫的主歌接上去，打電話給 Holder：來寫耶誕歌吧。[MusicRadar](https://www.musicradar.com/artists/its-christmaaaas-how-slade-created-a-festive-classic-with-a-little-help-from-john-lennon)\n\n兩人用木吉他彈給經紀人 Chas Chandler 聽，Chandler 當場說會拿冠軍。[MusicRadar](https://www.musicradar.com/artists/its-christmaaaas-how-slade-created-a-festive-classic-with-a-little-help-from-john-lennon)詞曲署名 Holder 和 Lea，製作人是 Chandler。[維基百科](https://en.wikipedia.org/wiki/Merry_Xmas_Everybody)"
+            },
+            {
+              "id": "stairwell",
+              "title": "熱浪裡，在樓梯間喊耶誕快樂",
+              "body": "錄音排在樂團美國東岸巡演的中間。錄音前十週，鼓手 Don Powell 出了車禍，女友 Angela Morris 身亡，他昏迷將近一週。[維基百科](https://en.wikipedia.org/wiki/Merry_Xmas_Everybody)之後他有短期記憶的問題。Lea 回想，Powell 記不住曲子，也沒人願意陪他排練，所以成品裡的貝斯、木吉他、鋼琴和簧風琴都是他彈的。[MusicRadar](https://www.musicradar.com/artists/its-christmaaaas-how-slade-created-a-festive-classic-with-a-little-help-from-john-lennon)\n\n錄音室是紐約的 Record Plant，在 321 West 44th Street 一棟摩天大樓的頂樓。Lea 說，他們想要有回音的空間，就把線拉到樓下走廊，在一群上班族之間大唱「So here it is, merry Christmas」。[MusicRadar](https://www.musicradar.com/artists/its-christmaaaas-how-slade-created-a-festive-classic-with-a-little-help-from-john-lennon)Holder 記得的是樓梯間，外面將近華氏 100 度，路過的美國人在問：「這四個瘋狂的英國人是誰？」[Official Charts 回顧](https://www.officialcharts.com/chart-news/chart-flashback-1973-slade-merry-xmas-everybody-christmas-number-one-noddy-holder-interview/)第一版樂團不滿意，最後用的是在走廊重錄的版本，整首歌花了五天。[維基百科](https://en.wikipedia.org/wiki/Merry_Xmas_Everybody)\n\n前奏的簧風琴，MusicRadar 寫是向隔壁錄音間的 John Lennon 借來的，他當時正在完成《Mind Games》；[MusicRadar](https://www.musicradar.com/artists/its-christmaaaas-how-slade-created-a-festive-classic-with-a-little-help-from-john-lennon)維基百科只寫 Lennon 剛在那裡做完《Mind Games》，沒提借琴。[維基百科](https://en.wikipedia.org/wiki/Merry_Xmas_Everybody)\n\n錄音月份也有幾種寫法：Official Charts 歌曲頁寫七月、一年最熱的某一天；[Official Charts 歌曲頁](https://www.officialcharts.com/songs/slade-merry-xmas-everybody/)MusicRadar 寫九月、一陣反常的熱浪；[MusicRadar](https://www.musicradar.com/artists/its-christmaaaas-how-slade-created-a-festive-classic-with-a-little-help-from-john-lennon)維基百科寫 1973 年夏末。[維基百科](https://en.wikipedia.org/wiki/Merry_Xmas_Everybody)"
+            },
+            {
+              "id": "take",
+              "title": "我們的看法",
+              "body": "我們的看法：Holder 說過，這首歌除了歌詞，其實沒有什麼耶誕的東西，連雪橇鈴都沒有。[Official Charts 2023 專訪](https://www.officialcharts.com/chart-news/christmas-number-1-contenders-slade-merry-xmas-everybody-noddy-holder-interview-2023/)聽起來的「耶誕感」，我們認為大半來自副歌那段大合唱：幾個人在空曠的走廊或樓梯間喊同一句，回音把四個人放大成一屋子的親戚。\n\n這也是一首拼起來的歌：Lea 在淋浴間想到的主歌，Holder 六年前丟掉的副歌，再加上一晚寫完的詞。它在熱浪裡、在別人辦公大樓的走廊裡錄成，寫的卻是英國一家人過耶誕的樣子。"
+            },
+            {
+              "id": "chart",
+              "title": "榜單紀錄與選曲理由",
+              "body": "單曲在 1973 年 12 月 7 日發行。[維基百科](https://en.wikipedia.org/wiki/Merry_Xmas_Everybody)在 1973 年 12 月 9 日那期英國官方單曲榜，它直接空降冠軍。[Official Singles Chart 1973-12-09](https://www.officialcharts.com/charts/singles-chart/19731209/7501/)原始那輪在榜 9 週，其中 5 週冠軍，也是那一年的耶誕冠軍；之後幾乎年年回到耶誕季的榜上。[Official Charts 歌曲頁](https://www.officialcharts.com/songs/slade-merry-xmas-everybody/)\n\n選這首，是因為它有原年代英國單曲榜冠軍的紀錄，而且五十多年後的耶誕季，仍會回到榜上。"
+            }
+          ],
+          "timeline": [
+            {
+              "date": "1967",
+              "event": "Holder 寫下〈Buy Me A Rocking Chair〉，後來丟棄（Official Charts 2023 專訪）。"
+            },
+            {
+              "date": "1973",
+              "event": "Holder 在沃爾索爾爸媽家一晚寫完歌詞（Official Charts 2023 專訪）。"
+            },
+            {
+              "date": "1973",
+              "event": "在紐約 Record Plant 錄音；月份有七月、九月、夏末三說（Official Charts、MusicRadar、維基百科）。"
+            },
+            {
+              "date": "1973-12-07",
+              "event": "單曲發行（維基百科）。"
+            },
+            {
+              "date": "1973-12-09",
+              "event": "英國官方單曲榜 1973-12-09 榜期空降第 1 名（歌曲頁該期標 15/12/1973）。"
+            }
+          ],
+          "places": [
+            {
+              "name": "Record Plant",
+              "detail": "MusicRadar 寫，錄音室在紐約 321 West 44th Street 一棟摩天大樓頂樓，副歌在樓下走廊錄。錄音室現況未查，沒有授權照片，附地址地圖連結。",
+              "query": "321 West 44th Street, New York",
+              "streetView": {
+                "url": "https://www.google.com/maps/search/?api=1&query=321+West+44th+Street%2C+New+York%2C+NY",
+                "label": "Google 地圖"
+              }
+            },
+            {
+              "name": "沃爾索爾",
+              "detail": "Holder 在家鄉沃爾索爾的爸媽家、童年臥室裡一晚寫完歌詞（Official Charts 2023 專訪）。地址不明，附城市地圖連結。",
+              "query": "Walsall",
+              "streetView": {
+                "url": "https://www.google.com/maps/search/?api=1&query=Walsall%2C+UK",
+                "label": "Google 地圖"
+              }
+            }
+          ],
+          "listen": {
+            "title": "Merry Xmas Everybody",
+            "artist": "Slade",
+            "note": "先聽前奏那幾秒簧風琴，再聽副歌大合唱的回音有多長；那是走廊的聲音，不是雪橇鈴。"
+          },
+          "sources": [
+            {
+              "title": "Official Charts｜George Griffiths：Christmas Number 1: Slade's Noddy Holder on 50 years of Merry Xmas Everybody（2023-12-09）",
+              "url": "https://www.officialcharts.com/chart-news/christmas-number-1-contenders-slade-merry-xmas-everybody-noddy-holder-interview-2023/"
+            },
+            {
+              "title": "Official Charts｜George Griffiths：Official Chart Flashback 1973: Noddy Holder remembers Slade's Number 1 debut with Merry Xmas Everybody（2023-12-14）",
+              "url": "https://www.officialcharts.com/chart-news/chart-flashback-1973-slade-merry-xmas-everybody-christmas-number-one-noddy-holder-interview/"
+            },
+            {
+              "title": "MusicRadar｜Neil Crossley：“It's Christmaaaas!”: How Slade created a festive classic - with a little help from John Lennon（2024-12-10）",
+              "url": "https://www.musicradar.com/artists/its-christmaaaas-how-slade-created-a-festive-classic-with-a-little-help-from-john-lennon"
+            },
+            {
+              "title": "Wikipedia｜Merry Xmas Everybody",
+              "url": "https://en.wikipedia.org/wiki/Merry_Xmas_Everybody"
+            },
+            {
+              "title": "Official Charts｜MERRY XMAS EVERYBODY – SLADE（歌曲頁與榜史）",
+              "url": "https://www.officialcharts.com/songs/slade-merry-xmas-everybody/"
+            },
+            {
+              "title": "Official Charts｜Official Singles Chart on 9/12/1973",
+              "url": "https://www.officialcharts.com/charts/singles-chart/19731209/7501/"
+            }
+          ],
+          "interests": [
+            "製作幕後",
+            "經典歌曲"
+          ],
+          "dailyKey": "2026-11-29:slade-merry-xmas-everybody-record-plant-stairwell"
+        },
+        {
           "id": "accusefive-ai-ren-cuo-guo-your-name-scooter",
           "city": "",
           "cityEn": "",
