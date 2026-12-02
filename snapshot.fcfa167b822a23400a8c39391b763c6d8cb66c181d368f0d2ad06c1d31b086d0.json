@@ -62136,6 +62136,568 @@
     "cityStories": {
       "rows": [
         {
+          "id": "chris-rea-driving-home-for-christmas-mini-snow",
+          "city": "Middlesbrough",
+          "cityEn": "Middlesbrough",
+          "artist": "Chris Rea",
+          "lens": "音樂人筆記",
+          "category": "經典歌曲",
+          "anchor": "車上只剩 220 鎊，他一邊看別的駕駛，一邊寫下這首歌",
+          "work": "Driving Home for Christmas",
+          "year": "1988",
+          "accent": "coral",
+          "title": "Chris Rea〈Driving Home for Christmas〉：車上只剩 220 鎊",
+          "deck": "1978 年快到耶誕節，妻子開著 Austin Mini 到 Abbey Road 接他。路上開始下雪，他看著對面愁苦的駕駛，把詞寫下來。後來這首歌進了鐵盒。",
+          "publishedAt": "2026-12-02",
+          "reviewedAt": "2026-12-02",
+          "readingMinutes": 3,
+          "people": [
+            "Chris Rea",
+            "Max Middleton"
+          ],
+          "topics": [
+            "音樂人筆記",
+            "經典歌曲"
+          ],
+          "tags": [
+            {
+              "type": "城市",
+              "label": "London",
+              "aliases": [
+                "倫敦",
+                "London, UK"
+              ]
+            },
+            {
+              "type": "打卡點",
+              "label": "Abbey Road Studios",
+              "aliases": [
+                "Abbey Road",
+                "Abbey Road studios"
+              ]
+            },
+            {
+              "type": "城市",
+              "label": "Middlesbrough",
+              "aliases": [
+                "米德爾斯伯勒",
+                "Middlesbrough, UK"
+              ]
+            }
+          ],
+          "sections": [
+            {
+              "id": "car",
+              "title": "車上只剩 220 鎊，天開始下雪",
+              "body": "2016 年，Chris Rea 對 The Guardian 說，〈Driving Home for Christmas〉的故事本身就像一則節日故事。那是 1978 年，快到耶誕節。他說，一切都快結束了：唱片合約差不多要完，經理人剛告訴他要離開。他只想從倫敦回到米德爾斯伯勒（Middlesbrough）的家，可唱片公司不肯付火車票，而他自己當時又被禁止開車。[The Guardian](https://www.theguardian.com/culture/2016/dec/19/chris-rea-how-we-made-driving-home-for-christmas)\n\n「人年輕的時候會做一些瘋狂的事。」他的妻子坐上家裡那輛舊的 Austin Mini，從米德爾斯伯勒一路開到 Abbey Road 錄音室來接他，接著兩人立刻往回開。後來天開始下雪。他們身上有 220 鎊，他一路上都在撥弄這筆錢。車一次次卡住，他看對面車道上的駕駛，一個個都顯得那麼愁苦。他開玩笑地唱起來：「We're driving home for Christmas…」每當路燈照進車裡，他就把詞寫下來。[The Guardian](https://www.theguardian.com/culture/2016/dec/19/chris-rea-how-we-made-driving-home-for-christmas)\n\n他們終於在凌晨 3 點到家。屋裡冷到雪掉在門墊上都不融。門口有一封信，來自 PRS America：他的〈Fool (If You Think It's Over)〉在美國成了暢銷曲，支票是 15,000 鎊。他說，他們從只剩最後 220 鎊，變成有錢買一棟房子。而這首歌，被他放進一個舊鐵盒，和那些還沒寫完的東西放在一起。[The Guardian](https://www.theguardian.com/culture/2016/dec/19/chris-rea-how-we-made-driving-home-for-christmas)"
+            },
+            {
+              "id": "piano",
+              "title": "兩台鋼琴，和一個鐵盒裡的詞",
+              "body": "若干年後，事業轉了過來。他和鍵盤手 Max Middleton 在試兩台新鋼琴，開始開玩笑，彈一種 Count Basie 那樣的東西。他裝作自己是 Nat King Cole。有人說：「這曲調很好，你該把它留下來。」他回去翻那個鐵盒，〈Driving Home for Christmas〉的詞，正好套得上去。[The Guardian](https://www.theguardian.com/culture/2016/dec/19/chris-rea-how-we-made-driving-home-for-christmas)\n\n他說，自己從來沒打算寫一首耶誕暢銷歌——「我是認真的音樂人！」所以這首歌一開始是作為 B 面發行。後來有 DJ 把唱片翻過來播，Max 建議他們重錄，再加進弦樂。Max 彈了那段明顯帶著爵士味道的前奏，他們做了一種 1950 年代耶誕頌歌式的編排，自己也很喜歡。它先是在電台熱了起來，後來開始每年重新進入前 40 名。[The Guardian](https://www.theguardian.com/culture/2016/dec/19/chris-rea-how-we-made-driving-home-for-christmas)\n\nGuardian 這篇也記下他第一次現場演出這首歌的情形：他們租了 12 門禮砲，在觀眾席倒了三英尺的雪，清理費花了他 12,000 鎊。[The Guardian](https://www.theguardian.com/culture/2016/dec/19/chris-rea-how-we-made-driving-home-for-christmas)"
+            },
+            {
+              "id": "take",
+              "title": "我們的看法",
+              "body": "我們的看法：寫下這首歌的時候，他並不是在慶祝回家，是車卡住了，對面的人都面無表情，他只好先哼一句。支票是另一首歌帶來的。這首被放進鐵盒的詞，後來才碰上那段鋼琴上的玩笑。"
+            },
+            {
+              "id": "chart",
+              "title": "榜單紀錄與選曲理由",
+              "body": "英國官方單曲榜歌曲頁寫，〈Driving Home for Christmas〉首次進榜是 1988 年 12 月 10 日那期，第 84 名。原始那一輪從 1988 年 12 月 10 日到 1989 年 1 月 7 日，共 5 週，1988 年 12 月 31 日那期最高第 53 名。目錄編號 GBAHS9904091，廠牌 RHINO。歌曲頁列出的總高峰第 10 名，是後來回榜（其後的輪次裡，2022 年 1 月 6 日那期到過第 10 名），不當作成年那一輪的高峰。[Official Charts 歌曲頁](https://www.officialcharts.com/songs/chris-rea-driving-home-for-christmas/)\n\n英國官方單曲榜 2026 年 11 月 27 日至 12 月 3 日這一期，此曲是第 60 名，前週第 90 名。[Official Singles Chart 2026-11-27](https://www.officialcharts.com/charts/singles-chart/20261127/7501/)歌曲頁把這一期標成 2026 年 12 月 3 日第 60 名，前一筆是 11 月 26 日第 90 名。[Official Charts 歌曲頁](https://www.officialcharts.com/songs/chris-rea-driving-home-for-christmas/)\n\n選這首，是因為他親口講過這首歌是在什麼樣的車上寫出來的，後來又怎麼從鐵盒裡被拿出來重錄，而且 1988 年那一輪英國單曲榜的名次可以核對。總高峰第 10 名是後來的回榜，這裡不用來替代當年的第 53 名。"
+            }
+          ],
+          "timeline": [
+            {
+              "date": "1978",
+              "event": "Guardian 2016 年訪問：快到耶誕節，妻子開 Austin Mini 到 Abbey Road 接他回米德爾斯伯勒；路上下雪，他寫下這首歌的詞。"
+            },
+            {
+              "date": "1988-12-10",
+              "event": "英國官方單曲榜首次進榜第 84 名。"
+            },
+            {
+              "date": "1988-12-31",
+              "event": "原始那一輪最高第 53 名。"
+            },
+            {
+              "date": "1989-01-07",
+              "event": "原始那一輪最後一週，第 93 名。"
+            },
+            {
+              "date": "2016-12-19",
+              "event": "The Guardian 刊出 How we made 訪問，他講述寫歌、鐵盒裡的詞，以及後來和 Max Middleton 重錄。"
+            },
+            {
+              "date": "2026-11-27",
+              "event": "英國官方單曲榜 2026-11-27～12-03 榜期第 60 名（前週第 90 名；歌曲頁本期標 03/12/2026）。"
+            }
+          ],
+          "places": [
+            {
+              "name": "Abbey Road Studios",
+              "detail": "Guardian 訪問裡，他說妻子從米德爾斯伯勒開車到 Abbey Road 錄音室接他。這是接人的地點，不是這首歌後來重錄的錄音室。附地圖連結。",
+              "query": "Abbey Road Studios, London",
+              "streetView": {
+                "url": "https://www.google.com/maps/search/?api=1&query=Abbey+Road+Studios%2C+London%2C+UK",
+                "label": "Google 地圖"
+              }
+            },
+            {
+              "name": "Middlesbrough",
+              "detail": "他要回家的目的地。Guardian 寫，他們終於在凌晨 3 點到家，屋裡冷到雪掉在門墊上都不融。",
+              "query": "Middlesbrough, UK",
+              "streetView": {
+                "url": "https://www.google.com/maps/search/?api=1&query=Middlesbrough%2C+UK",
+                "label": "Google 地圖"
+              }
+            }
+          ],
+          "listen": {
+            "title": "Driving Home for Christmas",
+            "artist": "Chris Rea",
+            "note": "先聽 Max Middleton 彈出的那段爵士味前奏，再聽他一路上看著別的駕駛哼出的那句 Driving home for Christmas。"
+          },
+          "sources": [
+            {
+              "title": "The Guardian｜Dave Simpson：Chris Rea: how we made Driving Home for Christmas（2016-12-19 刊，頁面標 2025-12-22 最後修改；2026-12-02 讀）",
+              "url": "https://www.theguardian.com/culture/2016/dec/19/chris-rea-how-we-made-driving-home-for-christmas"
+            },
+            {
+              "title": "Official Charts｜DRIVING HOME FOR CHRISTMAS – CHRIS REA（Official Singles Chart 歌曲頁，2026-12-02 讀）",
+              "url": "https://www.officialcharts.com/songs/chris-rea-driving-home-for-christmas/"
+            },
+            {
+              "title": "Official Charts｜Official Singles Chart Top 100 on 27/11/2026（27 November 2026 - 3 December 2026）",
+              "url": "https://www.officialcharts.com/charts/singles-chart/20261127/7501/"
+            }
+          ],
+          "interests": [
+            "製作幕後",
+            "經典歌曲",
+            "歌曲裡的人"
+          ],
+          "dailyKey": "2026-12-02:chris-rea-driving-home-for-christmas-mini-snow"
+        },
+        {
+          "id": "fish-leong-man-leng-first-verse-tears",
+          "city": "台北",
+          "cityEn": "Taipei",
+          "artist": "梁靜茹",
+          "lens": "音樂人筆記",
+          "category": "經典歌曲",
+          "anchor": "第一段才唱完，眼睛就紅了",
+          "work": "慢冷",
+          "year": "2019",
+          "accent": "sky",
+          "title": "梁靜茹〈慢冷〉：第一段才唱完，她的眼睛就紅了",
+          "deck": "蕭煌奇作曲，姚若龍作詞。她在錄音室唱完第一段就紅了眼眶，說光看歌詞就很心痛。MV 後來拍在華西街一帶的理容院。",
+          "publishedAt": "2026-12-02",
+          "reviewedAt": "2026-12-02",
+          "readingMinutes": 3,
+          "people": [
+            "梁靜茹",
+            "蕭煌奇",
+            "姚若龍",
+            "何男宏"
+          ],
+          "topics": [
+            "音樂人筆記",
+            "經典歌曲"
+          ],
+          "tags": [
+            {
+              "type": "城市",
+              "label": "台北",
+              "aliases": [
+                "臺北",
+                "Taipei"
+              ]
+            },
+            {
+              "type": "街區",
+              "label": "華西街",
+              "aliases": [
+                "華西街一帶",
+                "台北華西街",
+                "西門華西街"
+              ]
+            }
+          ],
+          "sections": [
+            {
+              "id": "studio",
+              "title": "第一段才唱完，眼睛就紅了",
+              "body": "2019 年 5 月 18 日，PlayMusic 寫梁靜茹錄〈慢冷〉的情形：她在錄音室裡才唱完第一段，就悲傷到紅了眼眶。她說：「光看歌詞就感到很心很痛，『說完了，好像話都說完了』大概很多人都有這樣的心情，感情變淡、沒有愛了，不過就是如此吧！」[PlayMusic](https://playmusic.tw/column_info.php?id=14275&type=news)\n\n同一篇寫，這首歌由蕭煌奇作曲、姚若龍作詞，是專輯《我好嗎？－太陽如常升起》裡，製作團隊認為最「慘」、聽完後座力最明顯的一首。歌詞寫的是兩個人還在一起，感情卻由濃轉淡：彼此不說分手，愛卻漸漸感覺不到；沒有了愛，連牽手都變得冷淡。PlayMusic 還把歌名和姚若龍先前為她寫的〈會呼吸的痛〉放在一起比，說這是他又為她寫出的情歌歌名。[PlayMusic](https://playmusic.tw/column_info.php?id=14275&type=news)"
+            },
+            {
+              "id": "mv",
+              "title": "華西街一帶，她去學怎麼修鬍子",
+              "body": "〈慢冷〉的 MV 由何男宏執導。PlayMusic 寫，他讓梁靜茹在片裡演一位「療癒理容師」，隔每四年的 2 月 29 日才在深夜營業，等待需要她的人。男主角是一名外表剛強、不輕易說愛的俄國男子，風塵僕僕到台灣來找這間理容院，在修鬍子和理髮的過程裡把情感放出來。[PlayMusic](https://playmusic.tw/column_info.php?id=14275&type=news)\n\n為了那場理容戲，何男宏到台北西區華西街一帶，找了一家台式理容院，再找來許多 30 年前的古董、老照片和超過百件的桌椅道具，重新布置成復古理容廳。[PlayMusic](https://playmusic.tw/column_info.php?id=14275&type=news)開拍前，梁靜茹去學了兩天專業理容師傅怎麼拿剃刀修鬍、理髮。PlayMusic 寫，她上場後架式十足，可開拍時還是擔心剃刀太鋒利，後面的理容動作改由專業老師傅完成。她說：「專業理容師需要專注力及細膩度，這些都是很值得學習的地方。」[PlayMusic](https://playmusic.tw/column_info.php?id=14275&type=news)\n\n劇本還要她學會一句俄文「我愛你」。開拍前她跟著老師反覆念，捲舌音多，她直呼「好難啊！」真正上場後，卻把那句話說了出來。她說，很喜歡導演寫的劇本，希望歌裡有一層反差：現在的人太容易表達情感，一個愛心圖案就可以說「我愛你」，可也有很多人不是這樣，尤其一些年長的人，要把這句話說出口很困難。[PlayMusic](https://playmusic.tw/column_info.php?id=14275&type=news)"
+            },
+            {
+              "id": "take",
+              "title": "我們的看法",
+              "body": "我們的看法：歌還在第一段，她已經紅了眼眶。那句「說完了，好像話都說完了」，比後來所有對「慢冷」的解釋都更短。MV 把她放進華西街一帶的理容廳，要她學拿剃刀，再學說一句「我愛你」。"
+            },
+            {
+              "id": "chart",
+              "title": "榜單紀錄與選曲理由",
+              "body": "Hit FM 2019 年度百首單曲第 21 名是梁靜茹〈慢冷〉，專輯欄寫《我好嗎？_太陽如常升起》。此頁於今日再讀。[Hit FM 2019 年度百首](https://www.hitoradio.com/newweb/chart_2.php?ch_year=2019)\n\n第三方部落格「台灣流行歌曲排行榜」轉錄的錢櫃 2026 年 11 月 24 日至 11 月 30 日國語點播榜，此曲是第 18 名。部落格標示日期為 2026 年 12 月 1 日。這是第三方轉錄，只作現況參考，不當原創年代的榜單證據。[錢櫃點播榜轉錄](https://tw-pop-chart.blogspot.com/2026/12/20261124-20261130.html)\n\n選這首，是因為錄音室裡那一段寫得清楚，詞曲作者和華西街一帶的 MV 拍攝也能核對，而且當年有 Hit FM 年度單曲榜的名次。"
+            }
+          ],
+          "timeline": [
+            {
+              "date": "2019-05-16",
+              "event": "PlayMusic 2019-05-18 文寫，專輯《我好嗎？－太陽如常升起》將於 5 月 16 日全亞洲發行。"
+            },
+            {
+              "date": "2019-05-18",
+              "event": "PlayMusic 刊出報導：她錄〈慢冷〉時唱完第一段就紅了眼眶；蕭煌奇作曲、姚若龍作詞；MV 由何男宏執導，布置於華西街一帶。"
+            },
+            {
+              "date": "2019",
+              "event": "Hit FM 2019 年度百首單曲，〈慢冷〉第 21 名。"
+            },
+            {
+              "date": "2026-11-24",
+              "event": "第三方部落格轉錄的錢櫃 2026/11/24～11/30 國語點播榜，此曲第 18 名（只作現況）。"
+            }
+          ],
+          "places": [
+            {
+              "name": "華西街",
+              "detail": "PlayMusic 寫，何男宏為了 MV 裡那場理容戲，到台北西區華西街一帶找了一家台式理容院，再布置成復古理容廳。來源只寫「一帶」，不指定某一家店名。附地圖搜尋連結。",
+              "query": "華西街, 台北",
+              "streetView": {
+                "url": "https://www.google.com/maps/search/?api=1&query=%E8%8F%AF%E8%A5%BF%E8%A1%97%2C+%E8%90%AC%E8%8F%AF%E5%8D%80%2C+%E5%8F%B0%E5%8C%97",
+                "label": "Google 地圖"
+              }
+            }
+          ],
+          "listen": {
+            "title": "慢冷",
+            "artist": "梁靜茹",
+            "note": "先聽她怎麼唱完第一段，再聽那句「說完了，好像話都說完了」落下來的位置。"
+          },
+          "sources": [
+            {
+              "title": "PlayMusic音樂網：詮釋愛情從濃烈到冷卻深陷其中的糾結　梁靜茹錄唱《慢冷》錄到心痛（2019-05-18）",
+              "url": "https://playmusic.tw/column_info.php?id=14275&type=news"
+            },
+            {
+              "title": "Hit FM｜2019 年度百首單曲（官方頁，2026-12-02 再讀，#21 梁靜茹〈慢冷〉，專輯《我好嗎？_太陽如常升起》）",
+              "url": "https://www.hitoradio.com/newweb/chart_2.php?ch_year=2019"
+            },
+            {
+              "title": "台灣流行歌曲排行榜：錢櫃 2026/11/24～11/30 國語點播榜（部落格標 2026年12月1日，第三方轉錄，2026-12-02 讀）",
+              "url": "https://tw-pop-chart.blogspot.com/2026/12/20261124-20261130.html"
+            }
+          ],
+          "interests": [
+            "製作幕後",
+            "MV 與地點",
+            "經典歌曲"
+          ],
+          "dailyKey": "2026-12-02:fish-leong-man-leng-first-verse-tears"
+        },
+        {
+          "id": "jj-lin-wo-dui-yuan-fen-xiao-xin-yi-yi-trailer-colors",
+          "city": "",
+          "cityEn": "",
+          "artist": "林俊傑",
+          "lens": "音樂人筆記",
+          "category": "新歌觀察",
+          "anchor": "先把片花裡的顏色放進旋律",
+          "work": "我對緣分小心翼翼",
+          "year": "2026",
+          "accent": "coral",
+          "title": "林俊傑〈我對緣分小心翼翼〉：先把片花裡的顏色放進旋律",
+          "deck": "看到《逐玉》的片花，他先記住情緒和顏色，再放進旋律。詞是方文山寫的。本週華語日榜從第 54 名跳到第 32 名。",
+          "publishedAt": "2026-12-02",
+          "reviewedAt": "2026-12-02",
+          "readingMinutes": 3,
+          "people": [
+            "林俊傑",
+            "方文山",
+            "張凌赫",
+            "田曦薇"
+          ],
+          "topics": [
+            "音樂人筆記",
+            "新歌觀察"
+          ],
+          "tags": [],
+          "sections": [
+            {
+              "id": "color",
+              "title": "先把片花裡的顏色放進旋律",
+              "body": "2026 年 3 月 6 日晚上，《逐玉》主演張凌赫和田曦薇為劇集開直播，林俊傑也進了直播間。聯合早報隔天寫，他談到創作這首主題曲〈我對緣分小心翼翼〉時說，最初是看到片花，被劇裡的情緒和畫面氣氛打動。印象最深的，是劇中人物的情感與故事線。他說：「我在捕捉劇情給我的色彩和感覺，然後再想辦法把這些感受放進旋律裡。」[聯合早報](https://www.zaobao.com.sg/entertainment/story20260307-8694951)\n\n在他看來，這部劇帶有溫暖而浪漫的氣質，所以希望歌也能把這種感覺傳出去，讓人聽到旋律時，會想到劇裡的故事。[聯合早報](https://www.zaobao.com.sg/entertainment/story20260307-8694951)聯合早報同時寫，詞是方文山填的。[聯合早報](https://www.zaobao.com.sg/entertainment/story20260307-8694951)\n\n同一篇還寫，田曦薇是他的歌迷。見到他出現在直播裡，她一度難以置信，甚至笑說還以為是 AI 生成的畫面。她當場催他出更多新歌，也希望他盡快再開演唱會。他的回應是：等有新歌推出時再安排演唱會，也期待以後能有更多音樂作品和影視內容的合作。[聯合早報](https://www.zaobao.com.sg/entertainment/story20260307-8694951)\n\nFTNN 新聞網 3 月 8 日也寫了同一個直播：他在首播當晚現身，分享創作靈感。田曦薇看見他出現，先問「這是AI嗎？」確認是真人以後，接著催他開演唱會，還說他說話跟唱歌一樣好聽。張凌赫則笑她，要她等一下去看回放，對照自己見到他前後判若兩人的反應。[FTNN 新聞網](https://www.ftnn.com.tw/news/528305)兩家都寫到「是不是 AI」這句，直播的時間也對得上；創作過程裡那句「把色彩和感覺放進旋律」，以聯合早報引他的話為準。[聯合早報](https://www.zaobao.com.sg/entertainment/story20260307-8694951)[FTNN 新聞網](https://www.ftnn.com.tw/news/528305)"
+            },
+            {
+              "id": "date",
+              "title": "發行日寫在 KKBOX 的時間戳裡",
+              "body": "這是劇集《逐玉》的主題曲。聯合早報把它寫成他為這部古裝劇創作並演唱的主題曲。[聯合早報](https://www.zaobao.com.sg/entertainment/story20260307-8694951)今日讀到的聯合早報與 FTNN，都沒有寫錄音室、編曲名單或 MV 拍在哪裡，這些細節這裡不補，也不把未核到的片場故事寫進來。[聯合早報](https://www.zaobao.com.sg/entertainment/story20260307-8694951)[FTNN 新聞網](https://www.ftnn.com.tw/news/528305)\n\n今日讀取的 KKBOX 華語單曲日榜 API，此曲 release_date 是 1772121600，對應 UTC 2026 年 2 月 26 日 16:00（台北時間 2 月 27 日 00:00），這類時間戳在 API 裡常被標成 2026-02-26。也就是說，平台常看到的日期，和把時區折成台北時間後的日期，會差在頭尾那一天。正文把兩種標法並陳，不拿其中一個覆蓋另一個。[KKBOX 華語單曲日榜](https://kma.kkbox.com/charts/daily/song?cate=297&lang=tc&terr=tw)"
+            },
+            {
+              "id": "take",
+              "title": "我們的看法",
+              "body": "我們的看法：他先記住的不是一句台詞，是片花裡的顏色和氣氛，再設法放進旋律。詞交給方文山。直播間裡有人先懷疑那是不是 AI，他才接著被催新歌、被催演唱會。那首歌，在直播開始之前就已經寫好了。"
+            },
+            {
+              "id": "chart",
+              "title": "榜單紀錄與選曲理由",
+              "body": "KKBOX 華語單曲日榜標示日期 2026-12-01，〈我對緣分小心翼翼（劇集《逐玉》主題曲）〉／林俊傑 (JJ Lin) 是第 32 名，前一日第 54 名。[KKBOX 華語單曲日榜](https://kma.kkbox.com/charts/daily/song?cate=297&lang=tc&terr=tw)\n\nKKBOX 華語單曲週榜標示日期 2026-11-26，此曲第 41 名，前週第 40 名。[KKBOX 華語單曲週榜](https://kma.kkbox.com/charts/weekly/song?cate=297&lang=tc&terr=tw)\n\n選這首，是因為他公開談過旋律怎麼從片花裡的色彩來，詞的作者也寫得清楚，而且日榜和週榜都可以核對。這首與網站已有的〈修煉愛情〉不是同一首歌。"
+            }
+          ],
+          "timeline": [
+            {
+              "date": "2026-02-27",
+              "event": "KKBOX 華語單曲日榜 API 的 release_date 1772121600 對應 UTC 2026-02-26 16:00（台北 2 月 27 日 00:00），API 常標 2026-02-26。"
+            },
+            {
+              "date": "2026-03-06",
+              "event": "聯合早報與 FTNN 寫，他在《逐玉》首播當晚的主演直播裡談這首歌的創作。"
+            },
+            {
+              "date": "2026-03-07",
+              "event": "聯合早報刊出報導，引他說先捕捉片花的色彩和感覺，再放進旋律；並寫方文山填詞。"
+            },
+            {
+              "date": "2026-03-08",
+              "event": "FTNN 刊出同一場直播的報導，記下田曦薇問「這是AI嗎？」。"
+            },
+            {
+              "date": "2026-11-26",
+              "event": "KKBOX 華語單曲週榜標示日期 2026-11-26，此曲第 41 名（前週第 40 名）。"
+            },
+            {
+              "date": "2026-12-01",
+              "event": "KKBOX 華語單曲日榜標示日期 2026-12-01，此曲第 32 名（前一日第 54 名）。"
+            }
+          ],
+          "places": [],
+          "listen": {
+            "title": "我對緣分小心翼翼",
+            "artist": "林俊傑",
+            "note": "先聽旋律怎麼把片花裡的顏色慢慢鋪開，再聽副歌裡「我對緣分小心翼翼」那一句。"
+          },
+          "sources": [
+            {
+              "title": "聯合早報：首為古裝劇寫主題曲 林俊傑成《逐玉》亮點（2026-03-07 15:12）",
+              "url": "https://www.zaobao.com.sg/entertainment/story20260307-8694951"
+            },
+            {
+              "title": "FTNN 新聞網｜陳沛妤：田曦薇見到偶像驚問：是AI嗎？　林俊傑揭《逐玉》主題曲靈感來源（2026-03-08 11:43）",
+              "url": "https://www.ftnn.com.tw/news/528305"
+            },
+            {
+              "title": "KKBOX 風雲榜｜華語單曲日榜（標示日期 2026-12-01，2026-12-02 讀）",
+              "url": "https://kma.kkbox.com/charts/daily/song?cate=297&lang=tc&terr=tw"
+            },
+            {
+              "title": "KKBOX 風雲榜｜華語單曲週榜（標示日期 2026-11-26，2026-12-02 讀）",
+              "url": "https://kma.kkbox.com/charts/weekly/song?cate=297&lang=tc&terr=tw"
+            }
+          ],
+          "interests": [
+            "電影與影集",
+            "新歌觀察",
+            "歌曲裡的人"
+          ],
+          "dailyKey": "2026-12-02:jj-lin-wo-dui-yuan-fen-xiao-xin-yi-yi-trailer-colors"
+        },
+        {
+          "id": "noah-kahan-draw-you-out-long-pond-dessner",
+          "city": "New York",
+          "cityEn": "New York",
+          "artist": "Noah Kahan",
+          "lens": "製作幕後",
+          "category": "新歌觀察",
+          "anchor": "他不想只寫一首關於 Haymitch 的歌",
+          "work": "Draw You Out",
+          "year": "2026",
+          "accent": "sage",
+          "title": "Noah Kahan〈Draw You Out〉：他不想只寫一首關於 Haymitch 的歌",
+          "deck": "為《飢餓遊戲》前傳寫主打歌時，他給自己一個條件：裡面要有 Haymitch，也要有他自己。歌是和 Aaron Dessner 一起做的。",
+          "publishedAt": "2026-12-02",
+          "reviewedAt": "2026-12-02",
+          "readingMinutes": 3,
+          "people": [
+            "Noah Kahan",
+            "Aaron Dessner",
+            "Suzanne Collins",
+            "Dave Cobb"
+          ],
+          "topics": [
+            "製作幕後",
+            "新歌觀察"
+          ],
+          "tags": [
+            {
+              "type": "城市",
+              "label": "New York",
+              "aliases": [
+                "紐約",
+                "New York, USA"
+              ]
+            },
+            {
+              "type": "打卡點",
+              "label": "Long Pond Studio",
+              "aliases": [
+                "Long Pond",
+                "Long Pond Studio, New York"
+              ]
+            },
+            {
+              "type": "城市",
+              "label": "Nashville",
+              "aliases": [
+                "納許維爾",
+                "Nashville, Tennessee"
+              ]
+            },
+            {
+              "type": "打卡點",
+              "label": "Gold Pacific Studios",
+              "aliases": [
+                "Gold Pacific Studios, Nashville"
+              ]
+            },
+            {
+              "type": "打卡點",
+              "label": "East Iris Studios",
+              "aliases": [
+                "East Iris Studios, Nashville"
+              ]
+            }
+          ],
+          "sections": [
+            {
+              "id": "self",
+              "title": "他不想只寫一首關於 Haymitch 的歌",
+              "body": "Noah Kahan 對 Billboard 說，寫〈Draw You Out〉之前做了不少功課。這是為電影寫歌的新經驗，他覺得興奮，可他也不想把自己整段拿掉：「我希望裡面有一部分是我，好讓我能在這個角色裡找到自己的位置，也確保兩邊都不會被犧牲掉。」[Billboard 訪談](https://www.billboard.com/music/music-news/noah-kahan-hunger-games-soundtrack-draw-you-out-interview-1236350417/)\n\n《飢餓遊戲：黎明曙光》（Sunrise on the Reaping）是 Suzanne Collins 筆下這個世界的前傳，寫的是第 50 屆飢餓遊戲，主角是 16 歲的 Haymitch Abernathy。Billboard 在訪問裡補了這層背景。[Billboard 訪談](https://www.billboard.com/music/music-news/noah-kahan-hunger-games-soundtrack-draw-you-out-interview-1236350417/)他接著說，如果只是「我來寫一首關於 Haymitch 的歌」，這首歌以後還要一直唱、還要在錄音室裡花很多力氣，他不確定自己連不連得上。「如果裡面沒有我的部分，我不知道自己能不能投入。我真的很慶幸這次找到了那個平衡。」[Billboard 訪談](https://www.billboard.com/music/music-news/noah-kahan-hunger-games-soundtrack-draw-you-out-interview-1236350417/)\n\nBillboard 把標題寫成「You’re Not Coming to Me For Heartwarming」。這是標題用語，不是他在訪問裡親口說出的那句，這裡只記標題，不另外演繹。[Billboard 訪談](https://www.billboard.com/music/music-news/noah-kahan-hunger-games-soundtrack-draw-you-out-interview-1236350417/)"
+            },
+            {
+              "id": "want",
+              "title": "「這是我一直想做的事」",
+              "body": "他對 Billboard 說，這是「一個瘋狂的機會」，也是他一直想做的事。「書我都讀過，電影我也都看過。」被問起此前為這個系列寫過主打歌的人——Taylor Swift、Lorde、Coldplay、Olivia Rodrigo——他回了一句：那聽起來就像他手機裡的播放清單。[Billboard 訪談](https://www.billboard.com/music/music-news/noah-kahan-hunger-games-soundtrack-draw-you-out-interview-1236350417/)\n\n「音樂在《飢餓遊戲》裡本來就佔了很大一塊。」他說，「要去對上導演在這些角色裡看見的東西，對上 Suzanne Collins 寫這些角色的用意，再試圖跟它對齊，是一件很大的工作，但也真的很好玩。」[Billboard 訪談](https://www.billboard.com/music/music-news/noah-kahan-hunger-games-soundtrack-draw-you-out-interview-1236350417/)MCA 新聞稿也引了這段，用字接近。[MCA 新聞稿](https://pressroom.mca.com/news/lead-single-from-the-hunger-games-sunrise-on-the-reaping-the-album-out-now-press-release/)\n\nRolling Stone 寫，歌發行前他在社群上說：「這是我一直想做的事，我很感謝能為這部動人的電影寫歌，我本來就熱愛 Suzanne Collins 的作品。」他接著寫，自己早就被 Haymitch 與 Lenore Dove 那個既悲慘又帶著希望的故事抓住，而寫一首關於他們所體現的目的、悲痛，以及在痛苦中撐下去的歌，會是他一直感謝的經驗。[Rolling Stone](https://www.rollingstone.com/music/music-news/noah-kahan-hunger-games-song-draw-you-out-1235635660/)"
+            },
+            {
+              "id": "room",
+              "title": "Long Pond，還有 Nashville 的兩間錄音室",
+              "body": "這首歌由他和 Aaron Dessner 合寫、合製。MCA 新聞稿和 Rolling Stone 都寫，錄音地點包括紐約的 Long Pond Studio，以及 Nashville 的 Gold Pacific Studios、East Iris Studios。[MCA 新聞稿](https://pressroom.mca.com/news/lead-single-from-the-hunger-games-sunrise-on-the-reaping-the-album-out-now-press-release/)[Rolling Stone](https://www.rollingstone.com/music/music-news/noah-kahan-hunger-games-song-draw-you-out-1235635660/)\n\n發行日，Billboard 2026 年 10 月 1 日的訪問寫，這首歌會在當週五（10 月 2 日）推出；原聲帶則訂在 11 月 13 日，電影 11 月 20 日上映。[Billboard 訪談](https://www.billboard.com/music/music-news/noah-kahan-hunger-games-soundtrack-draw-you-out-interview-1236350417/)MCA 10 月 1 日的新聞稿標題把主打歌寫成「現已發行」（Out Now），和 Billboard 寫的 10 月 2 日差一天，這裡並陳，不指定其中一個覆蓋另一個。[MCA 新聞稿](https://pressroom.mca.com/news/lead-single-from-the-hunger-games-sunrise-on-the-reaping-the-album-out-now-press-release/)[Billboard 訪談](https://www.billboard.com/music/music-news/noah-kahan-hunger-games-soundtrack-draw-you-out-interview-1236350417/)\n\n原聲帶由 Dave Cobb 擔任 executive producer，MCA 和 Rolling Stone 都有寫到。[MCA 新聞稿](https://pressroom.mca.com/news/lead-single-from-the-hunger-games-sunrise-on-the-reaping-the-album-out-now-press-release/)[Rolling Stone](https://www.rollingstone.com/music/music-news/noah-kahan-hunger-games-song-draw-you-out-1235635660/)同一張專輯裡還有別的歌，這篇只寫〈Draw You Out〉這一首，不把原聲帶當成一篇綜述。"
+            },
+            {
+              "id": "take",
+              "title": "我們的看法",
+              "body": "我們的看法：為一部已經有很多人代入的故事寫主打歌，最容易變成「我來替這個角色說話」。他給自己設的條件比較窄：裡面要有 Haymitch，也要有他自己。錄音室分寫在紐約和 Nashville，歌卻要落在同一個人身上。"
+            },
+            {
+              "id": "chart",
+              "title": "榜單紀錄與選曲理由",
+              "body": "英國官方單曲榜 2026 年 11 月 27 日至 12 月 3 日這一期，〈Draw You Out〉是第 23 名，前週第 46 名。[Official Singles Chart 2026-11-27](https://www.officialcharts.com/charts/singles-chart/20261127/7501/)Official Charts 歌曲頁把這一期標成 2026 年 12 月 3 日第 23 名，前一筆是 11 月 26 日第 46 名；歌曲頁總高峰是 2026 年 10 月 15 日第 16 名，目錄編號 USUMV2604219，廠牌 MCA/MERCURY。[Official Charts 歌曲頁](https://www.officialcharts.com/songs/noah-kahan-draw-you-out/)\n\nBillboard Hot 100「Week of December 5, 2026」公開頁（data-date=2026-12-05）上，此曲是第 55 名，前週第 71 名。此榜於今日讀取。[Billboard Hot 100](https://www.billboard.com/charts/hot-100/2026-12-05/)\n\n選這首，是因為他公開談過為什麼不能只寫成一首關於 Haymitch 的歌，合寫合製的人和錄音地點也寫得清楚，而且本週英國榜與新一期 Billboard Hot 100 都可以核對。"
+            }
+          ],
+          "timeline": [
+            {
+              "date": "2026-10-01",
+              "event": "Billboard 刊出訪問：他談寫這首歌時不想犧牲自己或角色的任何一邊；MCA 新聞稿同日把主打歌標成現已發行。"
+            },
+            {
+              "date": "2026-10-02",
+              "event": "Billboard 10 月 1 日文寫單曲於當週五（10 月 2 日）發行；Rolling Stone 同日報導並引他的社群說明。"
+            },
+            {
+              "date": "2026-10-15",
+              "event": "Official Charts 歌曲頁：英國官方單曲榜此曲高峰為 2026 年 10 月 15 日第 16 名。"
+            },
+            {
+              "date": "2026-11-13",
+              "event": "MCA 與 Billboard 寫，原聲帶訂於 11 月 13 日發行。"
+            },
+            {
+              "date": "2026-11-20",
+              "event": "MCA 與 Billboard 寫，電影於 11 月 20 日上映。"
+            },
+            {
+              "date": "2026-11-27",
+              "event": "英國官方單曲榜 2026-11-27～12-03 榜期第 23 名（前週第 46 名；歌曲頁本期標 03/12/2026）。"
+            },
+            {
+              "date": "2026-12-05",
+              "event": "今日讀取的 Billboard Hot 100（Week of December 5, 2026）第 55 名（前週第 71 名）。"
+            }
+          ],
+          "places": [
+            {
+              "name": "Long Pond Studio",
+              "detail": "MCA 新聞稿與 Rolling Stone 都寫，此曲與 Aaron Dessner 合寫合製，錄音地點包括紐約的 Long Pond Studio。附地圖搜尋連結，不指定未在來源中出現的門牌。",
+              "query": "Long Pond Studio, New York, USA",
+              "streetView": {
+                "url": "https://www.google.com/maps/search/?api=1&query=Long+Pond+Studio%2C+New+York%2C+USA",
+                "label": "Google 地圖"
+              }
+            },
+            {
+              "name": "Gold Pacific Studios",
+              "detail": "MCA 與 Rolling Stone 寫，錄音地點也包括 Nashville 的 Gold Pacific Studios。",
+              "query": "Gold Pacific Studios, Nashville, Tennessee",
+              "streetView": {
+                "url": "https://www.google.com/maps/search/?api=1&query=Gold+Pacific+Studios%2C+Nashville%2C+Tennessee",
+                "label": "Google 地圖"
+              }
+            },
+            {
+              "name": "East Iris Studios",
+              "detail": "MCA 與 Rolling Stone 寫，錄音地點也包括 Nashville 的 East Iris Studios。",
+              "query": "East Iris Studios, Nashville, Tennessee",
+              "streetView": {
+                "url": "https://www.google.com/maps/search/?api=1&query=East+Iris+Studios%2C+Nashville%2C+Tennessee",
+                "label": "Google 地圖"
+              }
+            }
+          ],
+          "listen": {
+            "title": "Draw You Out",
+            "artist": "Noah Kahan",
+            "note": "先聽他怎麼把自己放到這首歌裡，再聽副歌裡那句 I carry you on with me。"
+          },
+          "sources": [
+            {
+              "title": "Billboard｜Lyndsey Havens：Noah Kahan Talks Landing Lead Single For ‘Hunger Games: Sunrise on the Reaping’ Soundtrack: ‘You’re Not Coming to Me For Heartwarming’（2026-10-01）",
+              "url": "https://www.billboard.com/music/music-news/noah-kahan-hunger-games-soundtrack-draw-you-out-interview-1236350417/"
+            },
+            {
+              "title": "Rolling Stone｜Charisma Madarang：Noah Kahan Delivers Heartache and Hope on New ‘Hunger Games’ Single（2026-10-02）",
+              "url": "https://www.rollingstone.com/music/music-news/noah-kahan-hunger-games-song-draw-you-out-1235635660/"
+            },
+            {
+              "title": "MCA Pressroom：Lead Single From The Hunger Games: Sunrise on the Reaping (The Album) Out Now（2026-10-01）",
+              "url": "https://pressroom.mca.com/news/lead-single-from-the-hunger-games-sunrise-on-the-reaping-the-album-out-now-press-release/"
+            },
+            {
+              "title": "Official Charts｜DRAW YOU OUT – NOAH KAHAN（Official Singles Chart 歌曲頁，2026-12-02 讀）",
+              "url": "https://www.officialcharts.com/songs/noah-kahan-draw-you-out/"
+            },
+            {
+              "title": "Official Charts｜Official Singles Chart Top 100 on 27/11/2026（27 November 2026 - 3 December 2026）",
+              "url": "https://www.officialcharts.com/charts/singles-chart/20261127/7501/"
+            },
+            {
+              "title": "Billboard Hot 100｜Week of December 5, 2026（公開頁 data-date=2026-12-05，2026-12-02 讀）",
+              "url": "https://www.billboard.com/charts/hot-100/2026-12-05/"
+            }
+          ],
+          "interests": [
+            "製作幕後",
+            "電影與影集",
+            "新歌觀察"
+          ],
+          "dailyKey": "2026-12-02:noah-kahan-draw-you-out-long-pond-dessner"
+        },
+        {
           "id": "amei-bu-qing-zhi-qing-french-horn",
           "city": "",
           "cityEn": "",
