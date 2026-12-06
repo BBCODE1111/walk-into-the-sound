@@ -62136,6 +62136,592 @@
     "cityStories": {
       "rows": [
         {
+          "id": "ivy-bu-ai-jiu-bu-ai-one-afternoon",
+          "city": "",
+          "cityEn": "",
+          "artist": "艾薇 Ivy",
+          "lens": "音樂人筆記",
+          "category": "新歌觀察",
+          "anchor": "一個下午寫完，舞台前改了好幾版",
+          "work": "不愛就不愛",
+          "year": "2024",
+          "accent": "sage",
+          "title": "艾薇〈不愛就不愛〉：一個下午寫完，上台前改了好幾版",
+          "deck": "她在《下一戰歌手》唱了這首還沒發表的歌，上台前改了好幾個版本，連夢裡都聽到旋律。匯流新聞網寫，她和編曲于修一個下午就完成，DEMO 傳給製作人後旋律沒再改。首唱與上架日期，各來源寫法並列。",
+          "publishedAt": "2026-12-06",
+          "reviewedAt": "2026-12-06",
+          "readingMinutes": 4,
+          "people": [
+            "艾薇",
+            "于修",
+            "阿弟仔",
+            "陳芷儀",
+            "温曼尼",
+            "宋政傑"
+          ],
+          "topics": [
+            "音樂人筆記",
+            "新歌觀察"
+          ],
+          "tags": [],
+          "sections": [
+            {
+              "id": "stage",
+              "title": "台上唱的是一首還沒發表的歌",
+              "body": "艾薇在大陸音樂直播節目《下一戰歌手》一路過關，到了節目叫作「終極搶位之爭」的那一輪，她沒有唱別人的歌，而是唱了自己從未發表過的〈不愛就不愛〉。她對中國時報說，自己已經挑戰過搖滾、抒情、唱跳，「是時候讓大家看看更不一樣的艾薇」，所以選唱這首，完全展現自己。[中國時報](https://www.chinatimes.com/newspapers/20241103000518-260112)\n\n上台前，她為這首歌改了好幾個版本。中國時報寫「改了4、5種版本」，TVBS 寫「一連改了5種不同版本」，兩篇數字不完全一樣，這裡並列。TVBS 還寫，她下台後仍一直聽著其中一段轉音，反覆想怎麼把歌裡每一層意思唱得更真實。兩篇都引了她同一句話：「就連晚上夢裡都聽到這段旋律，夢見自己在舞台上唱這首〈不愛就不愛〉的畫面。」[中國時報](https://www.chinatimes.com/newspapers/20241103000518-260112)[TVBS](https://news.tvbs.com.tw/entertainment/music/2672499)"
+            },
+            {
+              "id": "date",
+              "title": "哪一天唱，哪一天上架",
+              "body": "這首歌第一次被聽見是哪一天，幾個來源寫法不同。中國時報 2024 年 11 月 3 日的報紙版寫，她是「1日晚」演唱。TVBS 的稿子標 2024 年 11 月 2 日 13 時 22 分發佈，內文卻寫節目在「昨（2）晚」播出第九集；稿件刊出時間和「昨晚」對不上，這裡照錄，不替它改日期。[中國時報](https://www.chinatimes.com/newspapers/20241103000518-260112)[TVBS](https://news.tvbs.com.tw/entertainment/music/2672499)\n\n上架日也要分開看。匯流新聞網 2024 年 12 月 19 日寫，這首歌「上個月初」在節目首度演唱，「隔日便數位上架」。環球音樂提供給 YouTube 的音檔頁標 Released on 2024-11-02，Apple Music 的單曲頁也標 2024 年 11 月 2 日。MV 則晚了一個多月，匯流寫，是選在她生日當天，也就是 12 月 19 日上線。[匯流新聞網](https://www.scooptw.com/cnews/323092/%E8%89%BE%E8%96%87%E7%94%9F%E6%97%A5%E6%8E%A8%E6%96%B0%E6%9B%B2%E3%80%8C%E4%B8%8D%E6%84%9B%E5%B0%B1%E4%B8%8D%E6%84%9B%E3%80%8D%E3%80%80%E5%8C%96%E8%BA%AB%E6%90%96%E6%BB%BE%E5%A5%B3%E7%A5%9E%E5%94%B1/)[環球音樂提供的音檔頁](https://www.youtube.com/watch?v=uAkIsO1HE74)[Apple Music](https://music.apple.com/tw/song/%E4%B8%8D%E6%84%9B%E5%B0%B1%E4%B8%8D%E6%84%9B/1776783766)"
+            },
+            {
+              "id": "afternoon",
+              "title": "一個下午寫完",
+              "body": "匯流新聞網寫，艾薇和編曲于修合作，兩人個性都偏「I」，初次見面只互相打了招呼，便不多說話，用一個下午完成了這首歌。她把 DEMO 傳給製作人，對方回了一句「很棒！」，旋律部分完全沒有再改。[匯流新聞網](https://www.scooptw.com/cnews/323092/%E8%89%BE%E8%96%87%E7%94%9F%E6%97%A5%E6%8E%A8%E6%96%B0%E6%9B%B2%E3%80%8C%E4%B8%8D%E6%84%9B%E5%B0%B1%E4%B8%8D%E6%84%9B%E3%80%8D%E3%80%80%E5%8C%96%E8%BA%AB%E6%90%96%E6%BB%BE%E5%A5%B3%E7%A5%9E%E5%94%B1/)\n\n報導都稱這首是她的自創曲。官方 MV 說明欄的名單寫得更細：作曲是艾薇與于修，作詞是陳芷儀、温曼尼；製作人是阿弟仔，編曲與鋼琴是于修；錄音師陳振發，在白金錄音室錄音，混音師樊乃綱，在有禾錄音室混音。環球音樂提供的音檔頁也列了同一組詞曲、製作、錄音與混音名字。匯流沒有寫出那位說「很棒」的製作人是誰，這裡不替它對上名字。[官方 MV 說明](https://www.youtube.com/watch?v=mpNKrWUhcy8)[環球音樂提供的音檔頁](https://www.youtube.com/watch?v=uAkIsO1HE74)[匯流新聞網](https://www.scooptw.com/cnews/323092/%E8%89%BE%E8%96%87%E7%94%9F%E6%97%A5%E6%8E%A8%E6%96%B0%E6%9B%B2%E3%80%8C%E4%B8%8D%E6%84%9B%E5%B0%B1%E4%B8%8D%E6%84%9B%E3%80%8D%E3%80%80%E5%8C%96%E8%BA%AB%E6%90%96%E6%BB%BE%E5%A5%B3%E7%A5%9E%E5%94%B1/)\n\n數位封面也有一段小故事。中國時報與 TVBS 都寫，封面請旅日設計師宋政傑創作，靈感來自艾薇小時候在學校扮演「馬戲團小丑」的樣子；TVBS 還寫，畫面裡她一手抱書、一手拿魔法杖，像要帶聽眾回到她成長的時光。官方 MV 名單裡，宋政傑掛的是標準字設計。[中國時報](https://www.chinatimes.com/newspapers/20241103000518-260112)[TVBS](https://news.tvbs.com.tw/entertainment/music/2672499)[官方 MV 說明](https://www.youtube.com/watch?v=mpNKrWUhcy8)"
+            },
+            {
+              "id": "why",
+              "title": "不是任性",
+              "body": "在節目首唱時，她對中國時報說，這首歌想讓大家知道，不管是愛情、友情、親情或任何情感，都不要盲目迎合別人，也不要因為別人說了什麼就改變自己：「在這個世界上，有很多愛你的人，所以那些不愛你的，不愛就不愛，絕對不要委屈自己，只為了讓別人愛你。」[中國時報](https://www.chinatimes.com/newspapers/20241103000518-260112)\n\n一個多月後 MV 上線，匯流寫，她把意思說得更清楚：並不是任性地「不愛就不愛」，而是懂得更愛自己，才勇敢放下。她說：「不愛你的人就算你做到滿分他還是不愛你，所以不要去為了不愛你的人盲目改變，而失去了自己。」MV 裡她不時甩頭，拍完後她笑說：「很輕鬆的MV，我只要唱歌就好，不過回去我跟樂手們的脖子應該都會滿痛的。」[匯流新聞網](https://www.scooptw.com/cnews/323092/%E8%89%BE%E8%96%87%E7%94%9F%E6%97%A5%E6%8E%A8%E6%96%B0%E6%9B%B2%E3%80%8C%E4%B8%8D%E6%84%9B%E5%B0%B1%E4%B8%8D%E6%84%9B%E3%80%8D%E3%80%80%E5%8C%96%E8%BA%AB%E6%90%96%E6%BB%BE%E5%A5%B3%E7%A5%9E%E5%94%B1/)\n\n官方 MV 說明欄附的歌詞裡，副歌唱的是「太努力的愛 不是的 那些都不是愛」。匯流也寫，這首歌是她第三張專輯的起點；官方 MV 說明欄列的專輯名稱是《當大人 be the change you want to see》。[官方 MV 說明](https://www.youtube.com/watch?v=mpNKrWUhcy8)[匯流新聞網](https://www.scooptw.com/cnews/323092/%E8%89%BE%E8%96%87%E7%94%9F%E6%97%A5%E6%8E%A8%E6%96%B0%E6%9B%B2%E3%80%8C%E4%B8%8D%E6%84%9B%E5%B0%B1%E4%B8%8D%E6%84%9B%E3%80%8D%E3%80%80%E5%8C%96%E8%BA%AB%E6%90%96%E6%BB%BE%E5%A5%B3%E7%A5%9E%E5%94%B1/)"
+            },
+            {
+              "id": "take",
+              "title": "我們的看法",
+              "body": "我們的看法：這首歌從舞台、上架到 MV，日期在不同報導裡各有寫法，但她講這首歌的意思，從首唱到 MV 上線都沒變。一個下午寫成、旋律沒再改，之後她把力氣花在台上那四、五個版本。"
+            }
+          ],
+          "timeline": [
+            {
+              "date": "2024-11-01",
+              "event": "中國時報 2024-11-03 報紙版寫，艾薇於「1日晚」在《下一戰歌手》演唱〈不愛就不愛〉；TVBS 2024-11-02 稿寫「昨（2）晚播出第九集」，兩說並列。"
+            },
+            {
+              "date": "2024-11-02",
+              "event": "環球音樂提供的 YouTube 音檔頁標 Released on 2024-11-02；Apple Music 單曲頁亦標 2024 年 11 月 2 日。匯流寫首唱「隔日便數位上架」。"
+            },
+            {
+              "date": "2024-12-19",
+              "event": "匯流新聞網寫，MV 於艾薇生日當天上線；官方 MV 同日上線。"
+            }
+          ],
+          "places": [],
+          "listen": {
+            "title": "不愛就不愛",
+            "artist": "艾薇 Ivy",
+            "note": "聽副歌「太努力的愛」那一段，再想她說的：不是任性，是更愛自己。"
+          },
+          "sources": [
+            {
+              "title": "中國時報｜池宗玲：〈不愛就不愛〉艾薇懶迎合他人（2024-11-03 04:10 報紙版）",
+              "url": "https://www.chinatimes.com/newspapers/20241103000518-260112"
+            },
+            {
+              "title": "TVBS 新聞網｜陳薈涵：蕭敬騰師妹艾薇硬起來！談感情拒受委屈 放話：不愛就不愛（2024-11-02 13:22）",
+              "url": "https://news.tvbs.com.tw/entertainment/music/2672499"
+            },
+            {
+              "title": "CNEWS 匯流新聞網影劇中心：艾薇生日推新曲「不愛就不愛」 化身搖滾女神唱出成長體悟（2024-12-19 18:21）",
+              "url": "https://www.scooptw.com/cnews/323092/%E8%89%BE%E8%96%87%E7%94%9F%E6%97%A5%E6%8E%A8%E6%96%B0%E6%9B%B2%E3%80%8C%E4%B8%8D%E6%84%9B%E5%B0%B1%E4%B8%8D%E6%84%9B%E3%80%8D%E3%80%80%E5%8C%96%E8%BA%AB%E6%90%96%E6%BB%BE%E5%A5%B3%E7%A5%9E%E5%94%B1/"
+            },
+            {
+              "title": "YouTube｜艾薇Ivy〈不愛就不愛 Let Love Slip Away〉Official Music Video（2024-12-19 上線；說明欄含詞曲與製作名單）",
+              "url": "https://www.youtube.com/watch?v=mpNKrWUhcy8"
+            },
+            {
+              "title": "YouTube｜不愛就不愛 · 艾薇（Provided to YouTube by Universal Music Group，Released on 2024-11-02）",
+              "url": "https://www.youtube.com/watch?v=uAkIsO1HE74"
+            },
+            {
+              "title": "Apple Music｜不愛就不愛 - Single · 艾薇（標 2024年11月2日）",
+              "url": "https://music.apple.com/tw/song/%E4%B8%8D%E6%84%9B%E5%B0%B1%E4%B8%8D%E6%84%9B/1776783766"
+            }
+          ],
+          "interests": [
+            "製作幕後",
+            "新歌觀察"
+          ],
+          "dailyKey": "2026-12-06:ivy-bu-ai-jiu-bu-ai-one-afternoon"
+        },
+        {
+          "id": "karencici-ai-ni-dan-shuo-bu-chukou-taeyang-taipei",
+          "city": "台北",
+          "cityEn": "Taipei",
+          "artist": "Karencici",
+          "lens": "音樂人筆記",
+          "category": "新歌觀察",
+          "anchor": "有人在 Threads 標記她，她才知道太陽唱了這首",
+          "work": "愛你但說不出口",
+          "year": "2024",
+          "accent": "sage",
+          "title": "Karencici〈愛你但說不出口〉：太陽在台北唱了它，她在 Threads 上才知道",
+          "deck": "2024 年 12 月 14 日，太陽在台北流行音樂中心唱了這首中文歌。Karencici 說是有人在 Threads 標記她才知道，隨即回唱一首太陽的歌。這是她開公司後的第一首中文單曲，MV 名單上的音樂與製作掛 Karencici 和 Kvnloverboy。",
+          "publishedAt": "2026-12-06",
+          "reviewedAt": "2026-12-06",
+          "readingMinutes": 3,
+          "people": [
+            "Karencici",
+            "kvn",
+            "太陽",
+            "Wayne Wei",
+            "Matt Sim"
+          ],
+          "topics": [
+            "音樂人筆記",
+            "新歌觀察"
+          ],
+          "tags": [
+            {
+              "type": "城市",
+              "label": "台北",
+              "aliases": [
+                "Taipei"
+              ]
+            },
+            {
+              "type": "打卡點",
+              "label": "台北流行音樂中心",
+              "aliases": [
+                "北流",
+                "Taipei Music Center"
+              ]
+            }
+          ],
+          "sections": [
+            {
+              "id": "night",
+              "title": "北流那一晚",
+              "body": "2024 年 12 月 14 日晚上，BIGBANG 的太陽在台北流行音樂中心開唱。鏡週刊的稿子寫，這是《TAEYANG 2024 TOUR [THE LIGHT YEAR] IN TAIPEI》，超過 4,500 名歌迷進場；他頻頻用中文和台下說話，還驚喜唱了一首中文歌，Karencici 的〈愛你但說不出口〉。KSD 韓星網與 iLady 也寫，那晚他另外唱了鄧麗君的〈月亮代表我的心〉。[FTNN（鏡週刊稿）](https://www.ftnn.com.tw/news/355703)[KSD 韓星網](https://www.koreastardaily.com/tc/news/156204)[iLady](https://ilady.life/bigbang-taeyang-karencici/)\n\nKarencici 本人不在現場。她在 2025 年 2 月對 Lifestyle Asia 說，自己是有人在 Threads 上標記她，才知道這件事：「I was like, no way.」她查了一下，發現真的是太陽唱了她的歌。KSD 韓星網引了她當時在 Threads 的貼文，大意是不敢相信太陽唱了她的歌，「誰有影片啦 我要看！！！」[Lifestyle Asia](https://www.lifestyleasia.com/hk/culture/music/tuning-in-karencici-hong-kong-aia-ozi-performance-interview-info/)[KSD 韓星網](https://www.koreastardaily.com/tc/news/156204)"
+            },
+            {
+              "id": "reply",
+              "title": "她回唱一首",
+              "body": "她決定回禮。KSD 韓星網寫，她隨即上傳一支影片，翻唱太陽的〈EYES, NOSE, LIPS〉，留言裡還說「好丟臉，我上傳了三次以為都沒成功」；iLady 也寫了她失手上傳三次的事。她對 Lifestyle Asia 說，翻唱影片放上 Instagram 之後，太陽按了讚。她原本並不知道太陽聽過她的歌。[KSD 韓星網](https://www.koreastardaily.com/tc/news/156204)[iLady](https://ilady.life/bigbang-taeyang-karencici/)[Lifestyle Asia](https://www.lifestyleasia.com/hk/culture/music/tuning-in-karencici-hong-kong-aia-ozi-performance-interview-info/)\n\n半年後她對 ETtoday 說：「我知道這首會中才發，但沒想到連韓國也這麼愛！」ETtoday 寫，之後還有多位南韓歌手翻唱這首歌。她在 Lifestyle Asia 的訪問裡也說，一首完全用中文唱的歌，竟然傳到韓國、泰國和美國的聽眾那裡，讓她很意外。[ETtoday](https://star.ettoday.net/news/2980381)[Lifestyle Asia](https://www.lifestyleasia.com/hk/culture/music/tuning-in-karencici-hong-kong-aia-ozi-performance-interview-info/)"
+            },
+            {
+              "id": "make",
+              "title": "自己開公司後的第一首中文單曲",
+              "body": "〈愛你但說不出口〉的官方 MV 在 2024 年 7 月 23 日上線。ETtoday 寫，這是她自立門戶、開公司後推出的第一首中文單曲。她說：「真的很感謝這首歌，有時候可以出一些『功能性』的歌也是好事。」她也坦言開公司很累，除了創作，還要自己處理報表、合約、繳稅、對帳；公司當時只有她一人，加上合作的會計，以及長期創作搭檔、也是男友的製作人 kvn。[官方 MV 說明](https://www.youtube.com/watch?v=vEEpj8fTKwY)[ETtoday](https://star.ettoday.net/news/2980381)\n\nMV 說明欄的名單寫，音樂由 Karencici 與 Kvnloverboy 創作，製作人是 Kvnloverboy，鍵盤 Wayne Wei，混音與母帶 Matt Sim。MV 的導演、攝影、剪接與調光也都掛 Kvnloverboy 的名字，創意總監則是 Karencici 自己。[官方 MV 說明](https://www.youtube.com/watch?v=vEEpj8fTKwY)\n\n兩人怎麼認識，她在兩個訪問裡都講過。她對 Lifestyle Asia 說，是在台北的星巴克排隊時，前面的人背著吉他袋，她心想這是個音樂人；對方好像當天才剛到台北，現金不夠，她就幫他付了錢。ETtoday 的版本是，她幫沒帶夠現金的他結帳，之後才發現他是共同好友李權哲的朋友。她對 Lifestyle Asia 說，kvn 也是她的導演，她所有的 MV 都是他拍的。MV 名單沒有寫明 Kvnloverboy 就是 kvn；我們的推斷是，她說 kvn 拍她所有的 MV，這支 MV 的導演又掛 Kvnloverboy，兩者應是同一人。[Lifestyle Asia](https://www.lifestyleasia.com/hk/culture/music/tuning-in-karencici-hong-kong-aia-ozi-performance-interview-info/)[ETtoday](https://star.ettoday.net/news/2980381)[官方 MV 說明](https://www.youtube.com/watch?v=vEEpj8fTKwY)"
+            },
+            {
+              "id": "sound",
+              "title": "用英文的邏輯寫中文歌",
+              "body": "她對 Lifestyle Asia 說，中文歌比較重歌詞，英文歌則是旋律先行，再放進聽起來好聽的字；她現在寫歌是兩者都用，「I tried to write Chinese music with the logic of English music」，因為自己不擅長很深的中文歌詞，比較在意的是「聽感」。被問到要推薦哪一首給不認識她的人，她選了這首，說它很好入口，是 pop R&B，也最能代表她的個性。[Lifestyle Asia](https://www.lifestyleasia.com/hk/culture/music/tuning-in-karencici-hong-kong-aia-ozi-performance-interview-info/)\n\nETtoday 寫，這首歌洋溢著千禧年風格，1998 年出生的她說，覺得自己的嗓音和音樂風格都很契合千禧年，「所以我有在想，可能接下來會再往那個方向做些嘗試。」[ETtoday](https://star.ettoday.net/news/2980381)"
+            },
+            {
+              "id": "take",
+              "title": "我們的看法",
+              "body": "我們的看法：這首歌是兩個人在一間小公司裡做出來的，名單上的音樂、製作與 MV，幾乎都在 Karencici 和 Kvnloverboy 兩人手上。她說自己寫中文歌靠的是聽感，一首她口中「功能性」的歌，最後被別的歌手在演唱會上唱起。"
+            }
+          ],
+          "timeline": [
+            {
+              "date": "2024-07-23",
+              "event": "〈愛你但說不出口〉官方 MV 上線；說明欄列音樂 Karencici、Kvnloverboy，製作 Kvnloverboy。"
+            },
+            {
+              "date": "2024-12-14",
+              "event": "太陽在台北流行音樂中心舉行《TAEYANG 2024 TOUR [THE LIGHT YEAR] IN TAIPEI》，唱了〈愛你但說不出口〉。"
+            },
+            {
+              "date": "2024-12-16",
+              "event": "KSD 韓星網寫，Karencici 在 Threads 回應，並上傳翻唱太陽〈EYES, NOSE, LIPS〉的影片。"
+            },
+            {
+              "date": "2025-02-19",
+              "event": "Lifestyle Asia 刊出訪問，她說是有人在 Threads 標記她才知道，以及用英文邏輯寫中文歌。"
+            },
+            {
+              "date": "2025-06-18",
+              "event": "ETtoday 刊出專訪，引「我知道這首會中才發，但沒想到連韓國也這麼愛」。"
+            }
+          ],
+          "places": [
+            {
+              "name": "台北流行音樂中心",
+              "detail": "鏡週刊（FTNN 轉載）、KSD 韓星網與 iLady 都寫，太陽 2024 年 12 月 14 日在這裡開唱，唱了〈愛你但說不出口〉。",
+              "query": "台北流行音樂中心",
+              "streetView": {
+                "url": "https://www.google.com/maps/search/?api=1&query=%E5%8F%B0%E5%8C%97%E6%B5%81%E8%A1%8C%E9%9F%B3%E6%A8%82%E4%B8%AD%E5%BF%83",
+                "label": "Google 地圖"
+              }
+            }
+          ],
+          "listen": {
+            "title": "愛你但說不出口",
+            "artist": "Karencici",
+            "note": "先聽原版，再想像一位韓國歌手在台北用中文唱它。"
+          },
+          "sources": [
+            {
+              "title": "FTNN 新聞網｜圖、文／鏡週刊：BIGBANG魅力無法擋 太陽唱〈愛你但說不出口〉中文歌太驚喜（2024-12-14 23:50）",
+              "url": "https://www.ftnn.com.tw/news/355703"
+            },
+            {
+              "title": "KSD 韓星網｜草莓：BIGBANG太陽演唱會獻唱Karencici華語歌〈愛你但說不出口〉！Karencici回禮〈眼鼻嘴〉！（2024-12-16 16:00）",
+              "url": "https://www.koreastardaily.com/tc/news/156204"
+            },
+            {
+              "title": "iLady 愛女也｜陳品妤：BIGBANG 太陽演唱會翻唱〈愛你但說不出口〉！Karencici 興奮喊：誰有影片我要看！（2024-12-17）",
+              "url": "https://ilady.life/bigbang-taeyang-karencici/"
+            },
+            {
+              "title": "Lifestyle Asia Hong Kong｜Aaron Chow：Tuning In: Karencici（2025-02-19 12:42 HKT）",
+              "url": "https://www.lifestyleasia.com/hk/culture/music/tuning-in-karencici-hong-kong-aia-ozi-performance-interview-info/"
+            },
+            {
+              "title": "ETtoday 星光雲｜蔡琛儀專訪：金曲36／被太陽唱到爆紅！Karencici親揭內幕...還曝王嘉爾真面目（2025-06-18 09:00）",
+              "url": "https://star.ettoday.net/news/2980381"
+            },
+            {
+              "title": "YouTube｜Karencici - 愛你但說不出口 (Official Music Video)（2024-07-23 上線；說明欄含製作名單）",
+              "url": "https://www.youtube.com/watch?v=vEEpj8fTKwY"
+            }
+          ],
+          "interests": [
+            "製作幕後",
+            "新歌觀察",
+            "現場演出"
+          ],
+          "dailyKey": "2026-12-06:karencici-ai-ni-dan-shuo-bu-chukou-taeyang-taipei"
+        },
+        {
+          "id": "lbi-jumping-machine-never-rode-it",
+          "city": "",
+          "cityEn": "",
+          "artist": "LBI利比",
+          "lens": "製作幕後",
+          "category": "新歌觀察",
+          "anchor": "把跳樓機的音效放進編曲，自己卻沒坐過",
+          "work": "Jumping Machine (跳樓機)",
+          "year": "2025",
+          "accent": "sage",
+          "title": "LBI利比〈跳樓機〉：把跳樓機的聲音放進歌裡，他自己沒坐過",
+          "deck": "他對《聯合早報》說，編曲時在網上看了很多遊樂場影片，發現跳樓機升空和降落時有一個音效，和團隊試著加進歌裡。被問為什麼不去現場聽，他說自己不太敢坐。名單上他是製作人與混音，不是詞曲作者。",
+          "publishedAt": "2026-12-06",
+          "reviewedAt": "2026-12-06",
+          "readingMinutes": 3,
+          "people": [
+            "LBI利比",
+            "姜洄",
+            "鹿柯的寧叔",
+            "卡其漠羅洋",
+            "趙楚峰"
+          ],
+          "topics": [
+            "製作幕後",
+            "新歌觀察"
+          ],
+          "tags": [],
+          "sections": [
+            {
+              "id": "sound",
+              "title": "從遊樂場影片裡找到的聲音",
+              "body": "這首歌最特別的一個聲音，不是在遊樂場錄的。LBI利比在 2026 年 5 月接受《聯合早報》電話訪問，被問到錄〈跳樓機〉時有什麼趣事，他說：「在編曲方面打磨了很久。我當時在網上找了很多遊樂場的視頻，發現跳樓機在升空和降落時會有一個音效。」他和團隊討論要不要把這個音效放進歌裡，讓它產生更大的落差感，「試了一下發現可行。」[聯合早報](https://www.zaobao.com.sg/entertainment/story20260507-9004263)\n\n記者接著問，是不是沒時間去遊樂場實地考察。他說其實是自己不太敢坐：「我會去遊樂園，但一次也沒有嘗試過跳樓機，我玩的（設施）比較養生、輕鬆一點，哈哈！」唱了無數遍〈跳樓機〉的人，沒坐過跳樓機。[聯合早報](https://www.zaobao.com.sg/entertainment/story20260507-9004263)\n\n這段話沒有說明音效最後放在歌的哪幾秒，也沒說是直接取樣還是重新做出來的聲音。這裡只照他說的寫：是在網上的遊樂場影片裡聽到，再和團隊試著加進編曲。[聯合早報](https://www.zaobao.com.sg/entertainment/story20260507-9004263)"
+            },
+            {
+              "id": "credits",
+              "title": "他不是詞曲作者",
+              "body": "〈跳樓機〉由他演唱，但詞曲不是他寫的。網易雲音樂官方頻道在 YouTube 上傳的版本，說明欄列的作詞是姜洄，作曲是鹿柯的寧叔，編曲是卡其漠羅洋，吉他是大牛。LBI利比的名字出現在製作人、混音與母帶、和聲三欄；製作人一欄同時列了 BackToBand 的趙楚峰，出品是索尼音樂。[網易雲音樂官方頻道](https://www.youtube.com/watch?v=t25937PbUp4)\n\n這和他的出身對得上。《聯合早報》寫，31 歲的 LBI利比本名時柏塵，早年在幕後當混音師與製作人，2021 年起才從幕後走到幕前，多首歌透過短影音平台被聽見。他說「LBI利比」原本是自己以前的網名，「隨機取的，就一直沿用至今」，覺得這個名字能帶給他不少幸運。[聯合早報](https://www.zaobao.com.sg/entertainment/story20260507-9004263)\n\n所以「在編曲方面打磨了很久」這句話，出自一個同時掛製作人與混音的人。副歌那句「Baby 我們的感情好像跳樓機／讓我突然地升空又急速落地」，詞是姜洄寫的；把真的跳樓機聲音放進去，則是他和團隊在編曲時的決定。[網易雲音樂官方頻道](https://www.youtube.com/watch?v=t25937PbUp4)[聯合早報](https://www.zaobao.com.sg/entertainment/story20260507-9004263)"
+            },
+            {
+              "id": "after",
+              "title": "歌比人先走出去",
+              "body": "他對《聯合早報》說，錄這首歌時並沒有預想到後來的成績：「我平時做音樂時，不太會去想這方面。從製作和創作的角度來說，我還是覺得應該以音樂本身出發，遵循內心的決定去做。」有網友說他「歌紅人不紅」，他回答：「其實我覺得挺好的。對於音樂人來說，既能保證私生活不被打擾，還可以專心去做自己的音樂。」[聯合早報](https://www.zaobao.com.sg/entertainment/story20260507-9004263)\n\nCTWANT 與緯來在 2026 年 6 月 17 日都寫，這首歌先後被韓星玉澤演、蕭煌奇和 Bii 畢書盡翻唱。CTWANT 引他說：「完全沒想到會有很多前輩們喜歡這首歌，有種被認可的感覺！」緯來則引他聽完前輩的版本後說，「彷彿像是聽了一首新歌，令人耳目一新！」[CTWANT](https://www.ctwant.com/article/485612/)[緯來新聞網](https://news.videoland.com.tw/article/d0dc5403-8dd6-488d-97a7-7271f63f22e5.html)\n\n兩篇也預告他 9 月 28 日在 Zepp New Taipei 開唱，是他第一次來台演出，並會在台北場安排不插電的限定橋段：「希望透過這樣的表演形式，讓大家感受到歌曲最真實的樣貌。」至於巡演從哪裡開始，說法不同：《聯合早報》寫 5 月 15 日的新加坡場是《利刃出鞘》巡演第一站；緯來寫巡演在前一年年底就已啟動，5 月結束了馬來西亞站。兩說並列，這裡不替哪一邊下結論。[CTWANT](https://www.ctwant.com/article/485612/)[緯來新聞網](https://news.videoland.com.tw/article/d0dc5403-8dd6-488d-97a7-7271f63f22e5.html)[聯合早報](https://www.zaobao.com.sg/entertainment/story20260507-9004263)"
+            },
+            {
+              "id": "take",
+              "title": "我們的看法",
+              "body": "我們的看法：這首歌的比喻是詞作者給的，但讓「升空、落地」真的有聲音的，是一個做幕後出身、自己卻不敢坐跳樓機的製作人。"
+            }
+          ],
+          "timeline": [
+            {
+              "date": "2025-02-20",
+              "event": "網易雲音樂官方頻道在 YouTube 上傳〈跳楼机〉，說明欄列詞姜洄、曲鹿柯的寧叔、編曲卡其漠羅洋，製作人 LBI利比與趙楚峰。"
+            },
+            {
+              "date": "2026-05-07",
+              "event": "《聯合早報》刊出電話訪問：跳樓機音效來自網上的遊樂場影片，他從沒坐過跳樓機。"
+            },
+            {
+              "date": "2026-06-17",
+              "event": "CTWANT、緯來預告 9 月 28 日 Zepp New Taipei 首度來台開唱，並寫多位歌手翻唱這首歌。"
+            }
+          ],
+          "places": [],
+          "listen": {
+            "title": "Jumping Machine (跳樓機)",
+            "artist": "LBI利比",
+            "note": "聽副歌「升空、落地」前後的聲音，想想那是從網上的遊樂場影片裡找來的。"
+          },
+          "sources": [
+            {
+              "title": "聯合早報｜唱過無數遍《跳樓機》 原唱LBI利比自曝從未坐過跳樓機（2026-05-07 05:00；原文簡體）",
+              "url": "https://www.zaobao.com.sg/entertainment/story20260507-9004263"
+            },
+            {
+              "title": "YouTube｜NetEase Cloud Music Official Channel：LBI利比 - 跳楼机（2025-02-20 上傳；說明欄含詞曲與製作名單）",
+              "url": "https://www.youtube.com/watch?v=t25937PbUp4"
+            },
+            {
+              "title": "CTWANT｜吳孟倫：〈跳樓機〉原唱宣布來台 許願第一站造訪北海岸（2026-06-17 14:21）",
+              "url": "https://www.ctwant.com/article/485612/"
+            },
+            {
+              "title": "緯來新聞網｜蕭宇涵：〈跳樓機〉原唱9月首度來台開唱 LBI利比打造專屬限定橋段（2026-06-17）",
+              "url": "https://news.videoland.com.tw/article/d0dc5403-8dd6-488d-97a7-7271f63f22e5.html"
+            }
+          ],
+          "interests": [
+            "製作幕後",
+            "新歌觀察"
+          ],
+          "dailyKey": "2026-12-06:lbi-jumping-machine-never-rode-it"
+        },
+        {
+          "id": "linkin-park-in-the-end-hollywood-vine-overnight",
+          "city": "洛杉磯",
+          "cityEn": "Los Angeles",
+          "artist": "Linkin Park",
+          "lens": "製作幕後",
+          "category": "經典歌曲",
+          "anchor": "一個人鎖在沒有窗的排練室寫了一整晚",
+          "work": "In The End",
+          "year": "2001",
+          "accent": "sage",
+          "title": "Linkin Park〈In The End〉：沒有窗的排練室，Mike Shinoda 寫了一整晚",
+          "deck": "Mike Shinoda 說，他在好萊塢 Hollywood and Vine 的排練室過夜，寫下鋼琴旋律、副歌和節拍。第二天鼓手 Rob 第一個聽到。這首歌當時算不算大歌、Chester 喜不喜歡它，Shinoda 自己就講過不同版本，這裡並列。",
+          "publishedAt": "2026-12-06",
+          "reviewedAt": "2026-12-06",
+          "readingMinutes": 3,
+          "people": [
+            "Mike Shinoda",
+            "Rob Bourdon",
+            "Chester Bennington",
+            "Brad Delson"
+          ],
+          "topics": [
+            "製作幕後",
+            "經典歌曲"
+          ],
+          "tags": [
+            {
+              "type": "城市",
+              "label": "洛杉磯",
+              "aliases": [
+                "Los Angeles",
+                "好萊塢",
+                "Hollywood"
+              ]
+            },
+            {
+              "type": "街區",
+              "label": "Hollywood and Vine",
+              "aliases": [
+                "好萊塢與藤街"
+              ]
+            }
+          ],
+          "sections": [
+            {
+              "id": "night",
+              "title": "一間沒有窗的排練室",
+              "body": "Mike Shinoda 寫〈In The End〉的那一晚，是一個人鎖在排練室裡過的。他在 2023 年上 The Howard Stern Show 時說，地點是好萊塢 Hollywood and Vine 一帶的排練空間；照規定不能過夜，但對方讓他留下來，因為他想多花點時間在音樂上。那時外頭「junkies and prostitutes」，他們把整個單位的門都鎖上，不想讓任何人進來。他說現在那裡已經變成一間高級壽司店。[The Howard Stern Show 片段](https://www.youtube.com/watch?v=9e60mpjKA1c)\n\n2020 年他對 Kerrang! 說了同一件事，細節稍有不同：那是他們很破舊的排練空間，器材都放在那裡，所以他想留下來寫；房間沒有窗，「so I’m in this weird daze」。同年 7 月，Blabbermouth 轉述他對 Rock Sound TV 的說法：那是好萊塢最髒亂的一角，街角有塔可店，隔壁是髮廊，那是他們付得起的排練室。[Kerrang!](https://www.kerrang.com/the-secret-history-of-linkin-parks-hybrid-theory-in-their-own-words)[Blabbermouth](https://blabbermouth.net/news/linkin-parks-mike-shinoda-discusses-writing-in-the-end-video)\n\n那一夜他做了多少，他在 Stern 節目上講得很具體：「I wrote that piano line, the chords, the chorus」，寫了一些饒舌，所有鼓組節拍的編程也是他坐在那裡做的。他說自己本來就在鋼琴上隨手彈，那段旋律就出來了；他一開始就知道要做成一來一往，Chester 唱一句，他接著饒舌。第一版的饒舌歌詞和後來不同，但到那晚結束，他認為副歌的詞已經寫好了。[The Howard Stern Show 片段](https://www.youtube.com/watch?v=9e60mpjKA1c)"
+            },
+            {
+              "id": "rob",
+              "title": "第二天，第一個聽到的是鼓手",
+              "body": "第二天最早到的是鼓手 Rob Bourdon。Shinoda 在不同訪問裡，把 Rob 的反應講成幾種版本。Stern 節目上，Rob 說的是：「Dude, this is the song that we’ve been waiting for」，這是我們最好的一首。Rock Sound TV 那次，他只說 Rob「was freaking out」。到了 Kerrang!，Rob 的話變長了：知道他昨晚在這裡寫歌，Rob 自己也正想著，他們需要一首更有旋律、更「timeless and universal」的歌。三種說法都出自 Shinoda 的轉述，這裡並列。[The Howard Stern Show 片段](https://www.youtube.com/watch?v=9e60mpjKA1c)[Blabbermouth](https://blabbermouth.net/news/linkin-parks-mike-shinoda-discusses-writing-in-the-end-video)[Kerrang!](https://www.kerrang.com/the-secret-history-of-linkin-parks-hybrid-theory-in-their-own-words)\n\n至於當時有沒有覺得這是一首大歌，他的說法也不一樣。他對 Stern 說：「It didn’t feel big to me. It didn’t feel like a hit song.」還說自己太年輕，不知道熱門歌是什麼感覺。可是 2020 年他對 Kerrang! 說，他一把 demo 放給團員聽，大家就知道這首歌很特別；他們當時雖然不知道會紅到這種程度，但知道這是他們做過最好入口的東西。[The Howard Stern Show 片段](https://www.youtube.com/watch?v=9e60mpjKA1c)[Kerrang!](https://www.kerrang.com/the-secret-history-of-linkin-parks-hybrid-theory-in-their-own-words)"
+            },
+            {
+              "id": "meaning",
+              "title": "歌在說的是什麼",
+              "body": "Stern 問他寫的時候在想什麼，他說那時只覺得沮喪：他們做了這麼多事，想找到某種身分、某種意義，卻行不通，「in the end」這一切都不重要，好像哪裡也去不了。Blabbermouth 轉述的 Rock Sound TV 訪問裡，他換了一種說法：這首歌其實在講一場和絕望的奇怪拉鋸，以及時間和人生的短暫；歌裡沒有答案，歌詞只是在原地繞圈。[The Howard Stern Show 片段](https://www.youtube.com/watch?v=9e60mpjKA1c)[Blabbermouth](https://blabbermouth.net/news/linkin-parks-mike-shinoda-discusses-writing-in-the-end-video)"
+            },
+            {
+              "id": "chester",
+              "title": "Chester 喜不喜歡它",
+              "body": "Loudwire 2023 年的文章引了 Chester Bennington 大約在 2013 年對 V Music 說的話：「I was never a fan of 'In The End' and I didn't even want it to be on the record, honestly.」但他緊接著說自己錯了，現在很愛這首歌，只是當時很難看出它有多好。[Loudwire](https://loudwire.com/linkin-park-chester-bennington-in-the-end-mike-shinoda/)\n\nShinoda 對這件事有自己的版本。他對 Stern 說，Chester 討厭這首歌是誤會：「He liked the song」，他只是更愛很重的東西，所以大家說這首該當單曲時，他的反應是「uh, whatever」，這不會是他自己挑的那首。他還說 Chester「was born for this」。2020 年對 Kerrang!，他又說 Chester 總說自己不懂這首歌，「the guys should never let me pick singles」，但他覺得 Chester 忘了，自己其實也有真正懂它的時候。[The Howard Stern Show 片段](https://www.youtube.com/watch?v=9e60mpjKA1c)[Loudwire](https://loudwire.com/linkin-park-chester-bennington-in-the-end-mike-shinoda/)[Kerrang!](https://www.kerrang.com/the-secret-history-of-linkin-parks-hybrid-theory-in-their-own-words)\n\n吉他手 Brad Delson 對 Kerrang! 說，後來現場唱到 bridge，台下聲音大到聽不見樂團，他們乾脆停下不彈，Chester 和 Mike 把麥克風伸向觀眾、把燈打亮。這首歌進錄音室之後怎麼錄，這幾篇訪問都沒有細說，這裡也不補。[Kerrang!](https://www.kerrang.com/the-secret-history-of-linkin-parks-hybrid-theory-in-their-own-words)"
+            },
+            {
+              "id": "take",
+              "title": "我們的看法",
+              "body": "我們的看法：這首歌的開頭很清楚，一個人、一台鋼琴、一間沒有窗的房間；之後的事，每個人記得的都不一樣。Rob 第二天說了什麼、這首歌當時算不算大歌、Chester 到底喜不喜歡它，連 Shinoda 自己也講過不只一個版本。"
+            }
+          ],
+          "timeline": [
+            {
+              "date": "2013",
+              "event": "Loudwire 引 Chester Bennington 約在此年對 V Music 說，他從來不是這首歌的粉絲，但後來承認自己錯了。"
+            },
+            {
+              "date": "2020-07-07",
+              "event": "Blabbermouth 轉述 Shinoda 對 Rock Sound TV 談 Hollywood and Vine 的排練室，以及歌在講與絕望的拉鋸。"
+            },
+            {
+              "date": "2020-10-07",
+              "event": "Kerrang! 刊出 Shinoda、Brad Delson、Joe Hahn 談《Hybrid Theory》，含這首歌的寫作與現場 bridge。"
+            },
+            {
+              "date": "2023-02-15",
+              "event": "The Howard Stern Show 片段上線，Shinoda 說他一晚寫下鋼琴、副歌與節拍，並說 Chester 討厭這首歌是誤會。"
+            }
+          ],
+          "places": [
+            {
+              "name": "Hollywood and Vine",
+              "detail": "Shinoda 在 The Howard Stern Show 與 Rock Sound TV（Blabbermouth 轉述）都說，寫歌的排練室在好萊塢 Hollywood and Vine 一帶；來源沒有寫出排練室名稱或門牌，地圖只標路口。",
+              "query": "Hollywood and Vine, Los Angeles",
+              "streetView": {
+                "url": "https://www.google.com/maps/search/?api=1&query=Hollywood+and+Vine%2C+Los+Angeles",
+                "label": "Google 地圖"
+              }
+            }
+          ],
+          "listen": {
+            "title": "In The End",
+            "artist": "Linkin Park",
+            "note": "先聽開頭那段鋼琴，再聽 Mike 與 Chester 一來一往；這是他那晚就決定好的結構。"
+          },
+          "sources": [
+            {
+              "title": "YouTube｜Mike Shinoda Wrote Linkin Park’s “In the End” in Just One Night（The Howard Stern Show 片段，2023-02-15 上線）",
+              "url": "https://www.youtube.com/watch?v=9e60mpjKA1c"
+            },
+            {
+              "title": "Kerrang!｜Luke Morton：The secret history of Linkin Park’s Hybrid Theory: In their own words（2020-10-07）",
+              "url": "https://www.kerrang.com/the-secret-history-of-linkin-parks-hybrid-theory-in-their-own-words"
+            },
+            {
+              "title": "BLABBERMOUTH.NET：LINKIN PARK's MIKE SHINODA Discusses Writing 'In The End' (Video)（2020-07-07，轉述 Rock Sound TV 訪問）",
+              "url": "https://blabbermouth.net/news/linkin-parks-mike-shinoda-discusses-writing-in-the-end-video"
+            },
+            {
+              "title": "Loudwire｜Jordan Blum：Did Chester Bennington Hate 'In the End'? Mike Shinoda Weighs in（2023-03-05）",
+              "url": "https://loudwire.com/linkin-park-chester-bennington-in-the-end-mike-shinoda/"
+            }
+          ],
+          "interests": [
+            "製作幕後",
+            "經典歌曲"
+          ],
+          "dailyKey": "2026-12-06:linkin-park-in-the-end-hollywood-vine-overnight"
+        },
+        {
+          "id": "one-direction-what-makes-you-beautiful-hotel-bathroom",
+          "city": "斯德哥爾摩",
+          "cityEn": "Stockholm",
+          "artist": "One Direction",
+          "lens": "歌曲裡的人",
+          "category": "經典歌曲",
+          "anchor": "旅館浴室裡想到的一句話，酒吧裡甩頭髮的那一刻",
+          "work": "What Makes You Beautiful",
+          "year": "2011",
+          "accent": "sage",
+          "title": "One Direction〈What Makes You Beautiful〉：旅館浴室裡聽到的一句話",
+          "deck": "詞曲作者 Savan Kotecha 說，太太某天早上說自己覺得很醜，他心裡想的那句話成了歌名。旋律早就存在手機裡。錄音前一晚，他想起第一次在斯德哥爾摩的酒吧看見她甩頭髮，改掉了副歌的一句。",
+          "publishedAt": "2026-12-06",
+          "reviewedAt": "2026-12-06",
+          "readingMinutes": 3,
+          "people": [
+            "Savan Kotecha",
+            "Rami Yacoub",
+            "Carl Falk",
+            "Harry Styles",
+            "Simon Cowell"
+          ],
+          "topics": [
+            "歌曲裡的人",
+            "經典歌曲"
+          ],
+          "tags": [
+            {
+              "type": "城市",
+              "label": "斯德哥爾摩",
+              "aliases": [
+                "Stockholm"
+              ]
+            }
+          ],
+          "sections": [
+            {
+              "id": "morning",
+              "title": "那天早上，旅館的浴室",
+              "body": "〈What Makes You Beautiful〉的第一句想法，是在旅館浴室裡冒出來的。詞曲作者 Savan Kotecha 2018 年對 The FADER 說，那天早上他要去錄音室前，人在旅館的浴室，太太說了一句「I feel so ugly today.」他心裡想的是：「You don't know you're beautiful and that's what makes you beautiful.」他把這句記進手機的備忘錄。他說太太是一位很美的瑞典女性。[The FADER](https://www.thefader.com/2018/04/20/savan-kotecha-interview-ariana-weeknd)\n\nBillboard 2017 年那篇訪問，撰稿人在導言裡把地點寫成倫敦一間旅館的馬桶上，說他是聽見太太在另一個房間說自己覺得很醜。Kotecha 在訪問裡回憶，他當時心裡說的是「No, no, you’re so beautiful, you don’t even know how beautiful you are」，接著想到，她不知道自己有多美，大概正是她美的原因，「Oh, that’s a good line!」倫敦這個城市名出自 Billboard 撰稿人的導言，The FADER 的訪問沒有寫城市。[Billboard](https://www.billboard.com/music/pop/one-direction-what-makes-you-beautiful-chorus-7776263/)[The FADER](https://www.thefader.com/2018/04/20/savan-kotecha-interview-ariana-weeknd)"
+            },
+            {
+              "id": "phone",
+              "title": "手機裡存了好幾個月的旋律",
+              "body": "歌名有了，旋律卻不是當天寫的。他對 The FADER 說，這是他為 One Direction 寫的第三首歌，那段旋律已經在手機裡存了好幾個月。到了錄音室，他和共同作者兼製作人 Rami Yacoub、Carl Falk 一起找和弦。[The FADER](https://www.thefader.com/2018/04/20/savan-kotecha-interview-ariana-weeknd)\n\n他對 Billboard 講得更細。三個人一開始在錄音室裡 jam，卻什麼都抓不到，他就開始翻手機，因為他平常會隨手錄下旋律片段，其中一段正是後來副歌的樣子。他又唱出「You don’t know-oh-ohhhh! You don’t know you’re beautiful!」問另外兩人覺得如何，對方回答：「Yep, sounds good, let’s go!」他說當時完全不知道這首歌會變成什麼。他也說自己寫歌習慣先從副歌開始，「if you don’t have the chorus, you’ve got nothing.」[Billboard](https://www.billboard.com/music/pop/one-direction-what-makes-you-beautiful-chorus-7776263/)"
+            },
+            {
+              "id": "hair",
+              "title": "前一晚改掉的那句歌詞",
+              "body": "副歌的詞在之後一個月左右還在改。Kotecha 對 Billboard 說，團員們要去斯德哥爾摩的錄音室錄這首歌，他會晚一天到，人在紐約的一間旅館。照他的習慣，歌手進錄音室之前，他會把每一句旋律和歌詞都再挑戰一遍。原本 demo 裡那句，是「You got me feeling things that I’ve never felt」之類的話，demo 是他自己唱的，他形容像一隻快死的貓。[Billboard](https://www.billboard.com/music/pop/one-direction-what-makes-you-beautiful-chorus-7776263/)\n\n那晚太太在旅館房間裡睡著，他覺得這句「not juicy enough」。因為歌是寫給太太的，他想起第一次見到她：她走進斯德哥爾摩的一間酒吧，甩了一下頭髮，他才看見她的臉。於是他把這個畫面寫進副歌。Billboard 的訪問稿把這句記成「The way that you flip your hair makes me overwhelmed」，Rolling Stone 的書摘引的歌詞則是「gets me overwhelmed」，兩處寫法不同，這裡照錄。[Billboard](https://www.billboard.com/music/pop/one-direction-what-makes-you-beautiful-chorus-7776263/)[Rolling Stone](https://www.rollingstone.com/music/music-features/one-direction-harry-styles-book-excerpt-1235631167/)"
+            },
+            {
+              "id": "sound",
+              "title": "要吉他，不要 R&B",
+              "body": "他對 The FADER 說，他在《X Factor》上就是這幾個男生的聲樂指導，比誰都清楚他們的聲音。他當時的主意是讓團體遠離 R&B，要有吉他，要純粹的流行、要好玩。對 Billboard 他說，那時大家都在做 Rihanna 那種舞曲流行，他對男團的原則是反著走，「If you’re just trying to be Usher, they’ll just buy Usher」，所以他們一直知道要做吉他、高能量的歌，而製作是 Carl 和 Rami 做對的。[The FADER](https://www.thefader.com/2018/04/20/savan-kotecha-interview-ariana-weeknd)[Billboard](https://www.billboard.com/music/pop/one-direction-what-makes-you-beautiful-chorus-7776263/)\n\nRolling Stone 刊出的 Jason Lipshutz 書摘，則從製作人那邊講。書中引 Rami 回憶，Simon Cowell 希望聲音「more organic, more guitars, big drums」，但他們也不能回頭把 One Direction 做成 Backstreet Boys。書中寫，三位製作人花了幾個星期把編曲搭起來。Kotecha 在書裡說：「Harry’s got that raspy thing that A.J. McLean had, and Liam’s got the Nick Carter kind of reliability.」[Rolling Stone](https://www.rollingstone.com/music/music-features/one-direction-harry-styles-book-excerpt-1235631167/)"
+            },
+            {
+              "id": "label",
+              "title": "唱片公司問他要不要改詞",
+              "body": "不是每個人一開始都放心。他對 Billboard 說，唱片公司曾兩三次問他要不要改歌詞，擔心「Isn’t it too cliched to say that?」他一再回答：「No, trust me, trust me, trust me…」他認為這句好就好在每個人都能對上。最後這首被選成第一支單曲。書摘則寫，他把 demo 傳給 Harry Styles 之後，很快收到一則簡訊：「I think you got it. I think you got the one here.」[Billboard](https://www.billboard.com/music/pop/one-direction-what-makes-you-beautiful-chorus-7776263/)[Rolling Stone](https://www.rollingstone.com/music/music-features/one-direction-harry-styles-book-excerpt-1235631167/)\n\n他對 Billboard 和 The FADER 都提到同一個場合：美國版《X Factor》首播的聚會上，哥倫比亞唱片的 Steve Barnett 與 Rob Stringer 走過來，說這首歌在美國會成功。Billboard 版本裡，他的反應是「What One Direction song?」，還反問對方確定嗎；The FADER 版本裡，對方說的是「That song is going to be massive in America」。[Billboard](https://www.billboard.com/music/pop/one-direction-what-makes-you-beautiful-chorus-7776263/)[The FADER](https://www.thefader.com/2018/04/20/savan-kotecha-interview-ariana-weeknd)"
+            },
+            {
+              "id": "take",
+              "title": "我們的看法",
+              "body": "我們的看法：這首歌的核心是一句寫給太太的話，旋律則是手機裡早就錄下的。最後補上的甩頭髮那句，來自他第一次在斯德哥爾摩酒吧看見她的那一刻；至於他最初想到歌名的那間旅館在不在倫敦，來源只有 Billboard 撰稿人的一句話。"
+            }
+          ],
+          "timeline": [
+            {
+              "date": "2011-09-11",
+              "event": "Rolling Stone 刊出的書摘寫，這首出道單曲於 2011 年 9 月 11 日發行。"
+            },
+            {
+              "date": "2017-04-28",
+              "event": "Billboard 刊出 Kotecha 訪問：手機裡的旋律、紐約旅館改詞、斯德哥爾摩錄音與酒吧裡的甩頭髮。"
+            },
+            {
+              "date": "2018-04-20",
+              "event": "The FADER 刊出 Kotecha 訪問：第三首為團體寫的歌，旅館浴室、手機備忘錄。"
+            },
+            {
+              "date": "2026-10-26",
+              "event": "Rolling Stone 刊出 Jason Lipshutz《A Whole Lotta History》書摘，引 Rami Yacoub 與 Kotecha。"
+            }
+          ],
+          "places": [],
+          "listen": {
+            "title": "What Makes You Beautiful",
+            "artist": "One Direction",
+            "note": "聽副歌那句甩頭髮，那是錄音前一晚才改進去的。"
+          },
+          "sources": [
+            {
+              "title": "Billboard｜Andrew Unterberger：Savan Kotecha on One Direction’s ‘What Makes You Beautiful’ Chorus and Boy Band Counter-Programming（2017-04-28）",
+              "url": "https://www.billboard.com/music/pop/one-direction-what-makes-you-beautiful-chorus-7776263/"
+            },
+            {
+              "title": "The FADER｜Alim Kheraj：How to write a perfect boyband song（Pop Factory 專欄，2018-04-20）",
+              "url": "https://www.thefader.com/2018/04/20/savan-kotecha-interview-ariana-weeknd"
+            },
+            {
+              "title": "Rolling Stone｜Larisha Paul：How ‘What Makes You Beautiful’ Became One Direction’s Perfect Introduction（Jason Lipshutz《A Whole Lotta History》書摘，2026-10-26）",
+              "url": "https://www.rollingstone.com/music/music-features/one-direction-harry-styles-book-excerpt-1235631167/"
+            }
+          ],
+          "interests": [
+            "歌曲裡的人",
+            "製作幕後",
+            "經典歌曲"
+          ],
+          "dailyKey": "2026-12-06:one-direction-what-makes-you-beautiful-hotel-bathroom"
+        },
+        {
           "id": "celine-dion-my-heart-will-go-on-new-york-demo",
           "city": "紐約",
           "cityEn": "New York",
